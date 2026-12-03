@@ -181,7 +181,7 @@ and developing digital learning resources.]
 
 ### Generative AI
 
-- AI tools used: [Names of AI tools]
+- AI tools used: [Chat GPT]
 - Conversation share link(s): [Insert link(s)]
 - Conversation log PDF(s): [Filename(s) or link(s)]
 

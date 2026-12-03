@@ -17,7 +17,7 @@
 | Item | Description |
 |---|---|
 | Group | Group [1] |
-| Members | [고나연, 문채원, 옥예서, 탁서영] |
+| Members | [고나연(발표자2), 문채원(리드미), 옥예서(발표자1), 탁서영(코딩)] |
 | Selected textbook lesson | Lesson [3] |
 | Lesson topic | [Topic] |
 | Target learners | [K7] |

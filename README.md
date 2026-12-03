@@ -16,12 +16,12 @@
 
 | Item | Description |
 |---|---|
-| Group | Group [Number] |
-| Members | [Names] |
-| Selected textbook lesson | Lesson [3 or 5] |
+| Group | Group [1] |
+| Members | [고나연, 문채원, 옥예서, 탁서영] |
+| Selected textbook lesson | Lesson [3] |
 | Lesson topic | [Topic] |
-| Target learners | [School level and grade] |
-| Lesson duration | [e.g., 45 minutes] |
+| Target learners | [K7] |
+| Lesson duration | [45 minutes] |
 | Learning Focus 1 | [Language learning area] |
 | Learning Focus 2 | [Language learning area] |
 | Streamlit website | [Website link] |

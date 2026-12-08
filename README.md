@@ -45,11 +45,11 @@ Adjust the stages and time allocation as needed.]
 
 | Stage | Time | Teacher Activities | Learner Activities | Digital Resources |
 |---|---:|---|---|---|
-| Introduction | [ ] min | | | |
-| Learning Activity 1 | [ ] min | | | |
-| Learning Activity 2 | [ ] min | | | |
-| Review and Assessment | [ ] min | | | |
-| **Total** | **[ ] min** | | | |
+| Introduction | [5] min |Activates prior knowledge and introduces greeting customs.|Share experiences and guess countries.|Lesson 3 website, greeting audio clips|
+| Learning Activity 1 | [15] min |Introduces vocabulary items and guides pronunciation practice.|Repeat words, read examples, and review meanings.|audio pronunciation, example sentences|
+| Learning Activity 2 | [20] min |Models key expressions and guides pair role-play.|Practice dialogues using country cards.|Key expressions, dialogue templates, Vocabulary list|
+| Review and Assessment | [5] min | | | |
+| **Total** | **[45] min** | | | |
 
 ## 4. Learning Activities
 

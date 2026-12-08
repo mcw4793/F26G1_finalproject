@@ -196,20 +196,19 @@ and developing digital learning resources.]
 
 - Streamlit
 - GitHub
-- [Other tools, if used]
-
+- Supabase
 ### Generative AI
 
 - AI tools used: [Chat GPT]
-- Conversation share link(s): [Insert link(s)]
+- Conversation share link(s): [고나연 : 문채원 : 옥예서 : 탁서영 :]
 - Conversation log PDF(s): [Filename(s) or link(s)]
 
 ## 10. Final Project Checklist
 
-- [ ] Selected a textbook lesson
-- [ ] Identified two complementary learning focuses
-- [ ] Defined clear learning objectives
-- [ ] Developed a lesson plan
+- [✓] Selected a textbook lesson
+- [✓] Identified two complementary learning focuses
+- [✓] Defined clear learning objectives
+- [✓] Developed a lesson plan
 - [ ] Built a multipage Streamlit app
 - [ ] Integrated digital learning activities
 - [ ] Tested page navigation and external links
@@ -225,6 +224,6 @@ and developing digital learning resources.]
 
 ---
 
-*Designed by Group [Number]*
+*Designed by Group [1]*
 
 *Digital Literacy and English Education | Fall 2026*

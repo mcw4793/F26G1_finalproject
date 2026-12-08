@@ -252,6 +252,98 @@ footer { text-align:center; color:var(--muted); padding:20px; font-size:13px; }
   nav button { padding:9px 12px; font-size:13px; }
   .brand { font-size:21px; }
 }
+:root {
+  color-scheme: light;
+  --primary: #285fc5;
+  --ink: #172033;
+  --muted: #46566c;
+  --green: #137a49;
+  --red: #c62828;
+  --border: #cbd5e1;
+}
+
+html, body {
+  color-scheme: light;
+  color: #172033;
+  background: #f3f7fc;
+}
+
+body {
+  font-weight: 500;
+}
+
+.card, .settings, .example, .translation,
+.sentence, table, input, select, textarea {
+  color: #172033;
+}
+
+.muted, .subtitle, footer {
+  color: #46566c;
+}
+
+nav button {
+  color: #46566c;
+}
+
+.option {
+  color: #172033;
+  background: #ffffff;
+  font-weight: 700;
+}
+
+.option.correct {
+  background: #dcfce7 !important;
+  border-color: #16865c !important;
+  color: #14532d !important;
+  opacity: 1 !important;
+}
+
+.option.wrong {
+  background: #fee2e2 !important;
+  border-color: #dc2626 !important;
+  color: #991b1b !important;
+  opacity: 1 !important;
+}
+
+.option:disabled {
+  opacity: 1;
+  cursor: default;
+}
+
+.feedback.good {
+  background: #dcfce7;
+  color: #14532d;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.feedback.bad,
+.feedback.hint {
+  background: #fee2e2;
+  color: #991b1b;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+input.correct,
+.answer-area.correct {
+  background: #dcfce7;
+  border-color: #16865c;
+  color: #14532d;
+}
+
+input.wrong,
+.answer-area.wrong {
+  background: #fee2e2;
+  border-color: #dc2626;
+  color: #991b1b;
+}
+
+#audioStatus {
+  font-size: 13px;
+  color: #46566c;
+  margin-bottom: 12px;
+}
 </style>
 </head>
 <body>

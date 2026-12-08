@@ -1,0 +1,1935 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hello Around the World</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary:#3975dc;
+  --light:#edf4ff;
+  --green:#16865c;
+  --red:#dc5260;
+  --ink:#24354b;
+  --muted:#718096;
+  --border:#dce5f0;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0;
+  background:#f3f7fc;
+  color:var(--ink);
+  font-family:'Nunito','Noto Sans KR',sans-serif;
+  line-height:1.7;
+}
+button,input,select,textarea { font:inherit; }
+button {
+  cursor:pointer;
+  border:0;
+  border-radius:12px;
+  padding:11px 17px;
+  font-weight:700;
+  transition:.15s;
+}
+button:hover { filter:brightness(.96); }
+button:active { transform:scale(.98); }
+button:disabled { opacity:.55; cursor:default; }
+.primary { background:var(--primary); color:white; }
+.secondary { background:var(--light); color:var(--primary); }
+.neutral { background:#edf0f5; color:var(--ink); }
+header {
+  background:white;
+  padding:20px 5%;
+  border-bottom:1px solid var(--border);
+}
+.brand { font-size:25px; font-weight:900; color:var(--primary); }
+.subtitle { color:var(--muted); font-size:13px; }
+nav {
+  display:flex;
+  gap:8px;
+  overflow-x:auto;
+  padding:15px 5%;
+  background:white;
+  position:sticky;
+  top:0;
+  z-index:10;
+  border-bottom:1px solid var(--border);
+}
+nav button {
+  background:transparent;
+  color:var(--muted);
+  white-space:nowrap;
+}
+nav button.active {
+  background:var(--light);
+  color:var(--primary);
+}
+main { max-width:1050px; margin:auto; padding:24px 18px 60px; }
+h1,h2,h3 { line-height:1.4; }
+h1 { font-size:34px; }
+h2 { font-size:25px; }
+h3 { font-size:19px; }
+.card {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:24px;
+  margin-bottom:18px;
+  box-shadow:0 5px 18px #294b7510;
+}
+.hero {
+  background:linear-gradient(125deg,#285dc2,#55a8e8);
+  color:white;
+  border-radius:24px;
+  padding:35px;
+  margin-bottom:22px;
+}
+.hero button { background:white; color:var(--primary); }
+.hero h1 { margin:10px 0; }
+.hero-icon { font-size:65px; }
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:16px;
+}
+.grid .card { margin:0; }
+.menu-card { cursor:pointer; }
+.menu-card:hover { border-color:var(--primary); }
+.big-icon { font-size:38px; }
+.row {
+  display:flex;
+  gap:10px;
+  align-items:center;
+  flex-wrap:wrap;
+}
+.between { justify-content:space-between; }
+.settings {
+  background:white;
+  padding:12px 16px;
+  border:1px solid var(--border);
+  border-radius:15px;
+  margin-bottom:22px;
+  font-size:13px;
+}
+select,input,textarea {
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:11px;
+  background:white;
+  color:var(--ink);
+}
+input[type=text],textarea { width:100%; }
+input[type=range] { padding:0; width:100px; }
+textarea { resize:vertical; min-height:100px; }
+.tabs { display:flex; flex-wrap:wrap; gap:8px; margin:15px 0; }
+.tabs button { background:#e8eef7; color:var(--ink); }
+.tabs button.active { background:var(--primary); color:white; }
+.progress {
+  height:10px;
+  background:#e7edf5;
+  border-radius:20px;
+  overflow:hidden;
+  margin:10px 0;
+}
+.progress div {
+  height:100%;
+  background:linear-gradient(90deg,#3975dc,#5fbadf);
+  transition:width .3s;
+}
+.muted { color:var(--muted); font-size:14px; }
+.word { font-size:25px; font-weight:900; color:var(--primary); }
+.tag {
+  display:inline-block;
+  padding:3px 10px;
+  background:var(--light);
+  color:var(--primary);
+  border-radius:20px;
+  font-size:12px;
+}
+.example {
+  background:#f5f8fd;
+  border-radius:10px;
+  padding:12px;
+  margin-top:12px;
+}
+.quiz { max-width:740px; margin:20px auto; }
+.question { font-size:25px; font-weight:800; margin:20px 0; }
+.options { display:grid; gap:12px; }
+.option {
+  background:white;
+  color:var(--ink);
+  border:2px solid var(--border);
+  text-align:left;
+  padding:15px;
+}
+.option:hover { border-color:var(--primary); }
+.option.correct { background:#e5f7ec; border-color:#48a87b; }
+.option.wrong { background:#fff0f1; border-color:#dc5260; }
+.feedback {
+  border-radius:12px;
+  padding:15px;
+  margin-top:16px;
+}
+.feedback:empty { display:none; }
+.feedback.good { background:#e5f7ec; color:#11653f; }
+.feedback.bad { background:#fff0f1; color:#a33240; }
+.feedback.hint { background:#fff6dc; color:#88641b; }
+.translation {
+  background:#f1f5fa;
+  padding:15px;
+  border-radius:12px;
+  margin-top:10px;
+  font-size:15px;
+}
+.hidden { display:none !important; }
+.reading-text { font-size:19px; line-height:1.9; }
+.reading-text mark {
+  background:#e0edff;
+  color:#245eb8;
+  border-radius:4px;
+  padding:1px 3px;
+}
+.sentence {
+  padding:15px 0;
+  border-bottom:1px solid var(--border);
+}
+.sentence:last-child { border-bottom:0; }
+.sentence p { font-size:17px; margin:5px 0; }
+.scene-art {
+  border-radius:18px;
+  overflow:hidden;
+  background:#e9f3ff;
+  margin:15px 0;
+}
+.scene-art svg { display:block; width:100%; height:auto; }
+.rule {
+  padding:15px;
+  background:var(--light);
+  border-left:4px solid var(--primary);
+  border-radius:8px;
+  margin:15px 0;
+}
+table {
+  border-collapse:collapse;
+  width:100%;
+  font-size:14px;
+}
+th,td { padding:12px; border:1px solid var(--border); text-align:left; }
+th { background:var(--light); }
+.table-wrap { overflow-x:auto; }
+.token {
+  background:var(--light);
+  color:var(--primary);
+  border:1px solid #c9dcff;
+}
+.answer-area {
+  min-height:65px;
+  background:#f6f8fc;
+  border:2px dashed #b9cce8;
+  padding:12px;
+  border-radius:12px;
+  margin:15px 0;
+}
+.guest-entry {
+  padding:15px;
+  background:#f6f8fc;
+  border-radius:12px;
+  margin:12px 0;
+  overflow-wrap:anywhere;
+}
+.center { text-align:center; }
+.score { font-size:50px; font-weight:900; color:var(--primary); }
+footer { text-align:center; color:var(--muted); padding:20px; font-size:13px; }
+@media(max-width:600px) {
+  h1 { font-size:27px; }
+  h2 { font-size:22px; }
+  .hero,.card { padding:19px; }
+  .question { font-size:21px; }
+  nav { padding:10px; }
+  nav button { padding:9px 12px; font-size:13px; }
+  .brand { font-size:21px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">🌍 Hello Around the World</div>
+  <div class="subtitle">Explore cultures. Learn English. Make connections.</div>
+</header>
+
+<nav id="navigation">
+  <button data-page="home" onclick="go('home')">🏠 Home</button>
+  <button data-page="instruction" onclick="go('instruction')">📖 Instruction</button>
+  <button data-page="vocabulary" onclick="go('vocabulary')">🗂️ Vocabulary</button>
+  <button data-page="reading" onclick="go('reading')">🌍 Reading</button>
+  <button data-page="grammar" onclick="go('grammar')">✏️ Grammar</button>
+  <button data-page="guestbook" onclick="go('guestbook')">💌 Guestbook</button>
+</nav>
+
+<main>
+  <div class="settings row">
+    <strong>🎧 Audio Settings</strong>
+    <label>
+      발음
+      <select id="accent" onchange="stopAudio()">
+        <option value="en-US">🇺🇸 American</option>
+        <option value="en-GB">🇬🇧 British</option>
+      </select>
+    </label>
+    <label>
+      속도
+      <input id="speed" type="range" min="0.6" max="1.2"
+        step="0.1" value="0.9"
+        oninput="document.getElementById('speedValue').textContent=this.value+'×'">
+      <span id="speedValue">0.9×</span>
+    </label>
+    <button class="neutral" onclick="pauseAudio()">⏸ 일시정지</button>
+    <button class="neutral" onclick="resumeAudio()">▶ 계속 듣기</button>
+    <button class="neutral" onclick="stopAudio()">⏹ 정지</button>
+  </div>
+
+  <div id="app"></div>
+</main>
+
+<footer>Hello Around the World · English Learning Journey 🌏</footer>
+
+<script>
+// ========================================
+// 1. Vocabulary Data
+// ========================================
+
+const words = [
+  {
+    word:"international", pos:"형용사",
+    meaning:"국제적인, 여러 나라의",
+    example:"It’s an international camp.",
+    translation:"국제 캠프예요."
+  },
+  {
+    word:"nervous", pos:"형용사",
+    meaning:"긴장한, 불안한",
+    example:"Hajun is a little nervous.",
+    translation:"하준이는 조금 긴장했어요."
+  },
+  {
+    word:"bow", pos:"동사",
+    meaning:"(고개 숙여) 인사하다, 절하다",
+    example:"In Korea, we bow.",
+    translation:"한국에서는 고개를 숙여 인사해요."
+  },
+  {
+    word:"shake hands", pos:"숙어",
+    meaning:"악수하다",
+    example:"In the USA, people shake hands.",
+    translation:"미국에서는 사람들이 악수해요."
+  },
+  {
+    word:"hold out", pos:"숙어",
+    meaning:"(손 등을) 내밀다",
+    example:"Ethan holds out his hand.",
+    translation:"이선은 손을 내밀어요."
+  },
+  {
+    word:"cheek", pos:"명사",
+    meaning:"볼, 뺨",
+    example:"Chloé touches her cheek to his cheek.",
+    translation:"클로이는 자신의 볼을 그의 볼에 대요."
+  },
+  {
+    word:"worry", pos:"동사",
+    meaning:"걱정하다",
+    example:"Don’t worry!",
+    translation:"걱정하지 마!"
+  },
+  {
+    word:"gently", pos:"부사",
+    meaning:"부드럽게, 살며시",
+    example:"Aroha gently presses her nose to his.",
+    translation:"아로하는 자신의 코를 그의 코에 살며시 대요."
+  },
+  {
+    word:"forehead", pos:"명사",
+    meaning:"이마",
+    example:"She touches his forehead with hers.",
+    translation:"그녀는 자신의 이마를 그의 이마에 대요."
+  },
+  {
+    word:"breath", pos:"명사",
+    meaning:"숨, 호흡",
+    example:"We share our breath.",
+    translation:"우리는 숨을 나눠요."
+  },
+  {
+    word:"share", pos:"동사",
+    meaning:"나누다, 함께 쓰다",
+    example:"Let’s share our snacks.",
+    translation:"우리 간식을 나눠 먹자."
+  },
+  {
+    word:"respect", pos:"명사",
+    meaning:"존경, 존중",
+    example:"The wai shows respect.",
+    translation:"와이는 존중을 나타내요."
+  },
+  {
+    word:"together", pos:"부사",
+    meaning:"함께, 같이",
+    example:"She puts her hands together.",
+    translation:"그녀는 두 손을 모아요."
+  },
+  {
+    word:"everywhere", pos:"부사",
+    meaning:"모든 곳에서, 어디에서나",
+    example:"Smiles are the same everywhere.",
+    translation:"미소는 어디에서나 같아요."
+  }
+];
+
+// ========================================
+// 2. Reading Data
+// ========================================
+
+const scenes = [
+  {
+    title:"캠프 첫날",
+    country:"International Youth Camp",
+    flag:"🌍",
+    art:"camp",
+    greeting:"Welcome!",
+    sentences:[
+      ["Today is the first day of the international Youth Camp.",
+       "오늘은 국제 청소년 캠프의 첫날이다."],
+      ["Kids from many countries are here.",
+       "여러 나라에서 온 아이들이 이곳에 있다."],
+      ["Hajun is from Korea.",
+       "하준이는 한국에서 왔다."],
+      ["He is excited, but he is a little nervous, too.",
+       "그는 신이 나지만 조금 긴장하기도 한다."],
+      ["“So many new friends!” he says.",
+       "그가 말한다. “새로운 친구들이 정말 많네!”"]
+    ]
+  },
+  {
+    title:"미국: 악수",
+    country:"The USA",
+    flag:"🇺🇸",
+    art:"handshake",
+    greeting:"Nice to meet you!",
+    sentences:[
+      ["A tall boy walks to Hajun.",
+       "키가 큰 소년이 하준이에게 걸어온다."],
+      ["“Hi, I’m Ethan. I’m from the USA. Nice to meet you.”",
+       "“안녕, 나는 이선이야. 미국에서 왔어. 만나서 반가워.”"],
+      ["Ethan holds out his hand.",
+       "이선은 손을 내민다."],
+      ["But Hajun bows.",
+       "하지만 하준이는 고개를 숙여 인사한다."],
+      ["Ethan laughs.",
+       "이선은 웃는다."],
+      ["“In the USA, we shake hands.”",
+       "“미국에서는 악수를 해.”"],
+      ["“Oh, I see!”",
+       "“아, 그렇구나!”"],
+      ["Hajun shakes Ethan’s hand.",
+       "하준이는 이선과 악수한다."]
+    ]
+  },
+  {
+    title:"프랑스: 볼 인사",
+    country:"France",
+    flag:"🇫🇷",
+    art:"cheek",
+    greeting:"La bise",
+    sentences:[
+      ["Next, Hajun meets Chloé from France.",
+       "다음으로 하준이는 프랑스에서 온 클로이를 만난다."],
+      ["This time, Hajun holds out his hand.",
+       "이번에는 하준이가 손을 내민다."],
+      ["But Chloé leans in and touches her cheek to his cheek, one side and then the other.",
+       "하지만 클로이는 몸을 가까이하고 한쪽 볼을 댄 다음 다른 쪽 볼을 댄다."],
+      ["Hajun’s face turns red.",
+       "하준이의 얼굴이 빨개진다."],
+      ["Chloé smiles.",
+       "클로이는 미소를 짓는다."],
+      ["“Don’t worry! In France, friends greet like this. We call it la bise.”",
+       "“걱정하지 마! 프랑스에서는 친구들이 이렇게 인사해. 우리는 이것을 라 비즈라고 불러.”"]
+    ]
+  },
+  {
+    title:"뉴질랜드: 홍이",
+    country:"New Zealand",
+    flag:"🇳🇿",
+    art:"hongi",
+    greeting:"Kia ora!",
+    sentences:[
+      ["Then a girl from New Zealand comes over.",
+       "그때 뉴질랜드에서 온 한 소녀가 다가온다."],
+      ["“Kia ora! I’m Aroha. I’m Māori.”",
+       "“키아 오라! 나는 아로하야. 나는 마오리족이야.”"],
+      ["“Kia ora? What does that mean?” Hajun asks.",
+       "“키아 오라? 그게 무슨 뜻이야?” 하준이가 묻는다."],
+      ["“It means hello. Let me show you the hongi.”",
+       "“안녕이라는 뜻이야. 내가 홍이를 보여 줄게.”"],
+      ["Aroha gently presses her nose and forehead to Hajun’s.",
+       "아로하는 자신의 코와 이마를 하준이의 코와 이마에 살며시 댄다."],
+      ["“We share our breath. Now we are friends.”",
+       "“우리는 숨을 나눠. 이제 우리는 친구야.”"]
+    ]
+  },
+  {
+    title:"태국: 와이",
+    country:"Thailand",
+    flag:"🇹🇭",
+    art:"wai",
+    greeting:"Sawasdee!",
+    sentences:[
+      ["Last, Hajun meets Ploy from Thailand.",
+       "마지막으로 하준이는 태국에서 온 플로이를 만난다."],
+      ["Ploy puts her hands together and bows a little.",
+       "플로이는 두 손을 모으고 고개를 조금 숙인다."],
+      ["“Sawasdee! This is the wai. It shows respect.”",
+       "“사왓디! 이것은 와이야. 존중을 나타내.”"],
+      ["Hajun puts his hands together, too.",
+       "하준이도 두 손을 모은다."],
+      ["“Sawasdee!”",
+       "“사왓디!”"]
+    ]
+  },
+  {
+    title:"캠프파이어",
+    country:"Korea & Friendship",
+    flag:"🇰🇷",
+    art:"fire",
+    greeting:"Annyeonghaseyo!",
+    sentences:[
+      ["That night, the friends sit around the campfire.",
+       "그날 밤, 친구들은 캠프파이어 주변에 둘러앉는다."],
+      ["“Hajun, how do you say hello in Korea?” Ethan asks.",
+       "“하준아, 한국에서는 어떻게 인사해?” 이선이 묻는다."],
+      ["Hajun stands up and bows.",
+       "하준이는 일어나 고개를 숙여 인사한다."],
+      ["“We say ‘Annyeonghaseyo.’ In Korea, we bow. It shows respect, too.”",
+       "“우리는 ‘안녕하세요’라고 말해. 한국에서는 고개를 숙여 인사해. 이것도 존중을 나타내.”"],
+      ["“Let’s try it!” says Chloé.",
+       "“우리도 해 보자!” 클로이가 말한다."],
+      ["Everyone bows together and laughs.",
+       "모두 함께 고개를 숙여 인사하고 웃는다."],
+      ["Hajun thinks, “Hello is different everywhere, but a smile is the same.”",
+       "하준이는 생각한다. “인사말은 곳마다 다르지만 미소는 같아.”"]
+    ]
+  }
+];
+
+// ========================================
+// 3. Quiz Data
+// ========================================
+
+const readingQuestions = [
+  {
+    type:"choice", question:"Where is Hajun from?",
+    options:["Korea","France","Thailand","The USA"],
+    answer:"Korea",
+    hint:"Scene 1에서 하준이의 출신 국가를 찾아보세요.",
+    explanation:"Hajun is from Korea. 하준이는 한국에서 왔어요."
+  },
+  {
+    type:"choice", question:"Hajun is nervous on the first day.",
+    options:["True","False"], answer:"True",
+    hint:"Scene 1의 nervous가 포함된 문장을 확인하세요.",
+    explanation:"하준이는 신이 나면서도 조금 긴장했어요."
+  },
+  {
+    type:"choice", question:"How does Ethan greet Hajun?",
+    options:["He shakes hands.","He bows.","He does the wai.","He does the hongi."],
+    answer:"He shakes hands.",
+    hint:"Scene 2에서 Ethan이 손을 내밀어요.",
+    explanation:"Ethan은 악수로 인사해요."
+  },
+  {
+    type:"choice", question:"What is la bise?",
+    options:["A cheek greeting","A handshake","A bow","A campfire"],
+    answer:"A cheek greeting",
+    hint:"Scene 3의 cheek에 주목하세요.",
+    explanation:"La bise는 볼을 가까이 대는 인사법이에요."
+  },
+  {
+    type:"choice", question:"Kia ora means goodbye.",
+    options:["True","False"], answer:"False",
+    hint:"Aroha가 Kia ora의 뜻을 설명해요.",
+    explanation:"Kia ora는 본문에서 hello라는 뜻으로 사용돼요."
+  },
+  {
+    type:"choice", question:"Which greeting involves the nose and forehead?",
+    options:["The hongi","The wai","La bise","Shaking hands"],
+    answer:"The hongi",
+    hint:"Scene 4의 인사법을 떠올려 보세요.",
+    explanation:"홍이는 코와 이마를 가까이 대는 마오리 전통 인사법이에요."
+  },
+  {
+    type:"choice", question:"Where is Ploy from?",
+    options:["Thailand","New Zealand","Korea","France"],
+    answer:"Thailand",
+    hint:"Scene 5의 첫 문장을 확인하세요.",
+    explanation:"Ploy is from Thailand."
+  },
+  {
+    type:"choice", question:"The wai shows respect.",
+    options:["True","False"], answer:"True",
+    hint:"Ploy가 와이의 의미를 설명해요.",
+    explanation:"와이는 존중을 나타내는 인사법이에요."
+  },
+  {
+    type:"choice", question:"What do the friends try at the campfire?",
+    options:["Bowing","The hongi","La bise","Shaking hands"],
+    answer:"Bowing",
+    hint:"하준이가 한국의 인사법을 알려 줘요.",
+    explanation:"친구들은 함께 고개를 숙여 인사해요."
+  },
+  {
+    type:"choice", question:"What is the main message of the story?",
+    options:[
+      "Greetings are different, but smiles connect us.",
+      "Everyone must greet in the same way.",
+      "Only one greeting is correct.",
+      "Learning greetings is not important."
+    ],
+    answer:"Greetings are different, but smiles connect us.",
+    hint:"본문의 마지막 문장을 떠올려 보세요.",
+    explanation:"인사법은 다양하지만 미소와 존중의 마음은 서로를 연결해 줘요."
+  }
+];
+
+const thirdPersonQuestions = [
+  {
+    question:"Ethan _____ Hajun’s hand. (shake)",
+    answer:"shakes", hint:"Ethan은 3인칭 단수예요. -s를 붙여 보세요.",
+    explanation:"shake → shakes: 대부분의 동사에는 -s를 붙여요."
+  },
+  {
+    question:"Chloé _____ her cheek to his cheek. (touch)",
+    answer:"touches", hint:"touch는 -ch로 끝나요.",
+    explanation:"touch → touches: -ch로 끝나는 동사에는 -es를 붙여요."
+  },
+  {
+    question:"Ploy _____ her hands together. (put)",
+    answer:"puts", hint:"put에 -s를 붙여 보세요.",
+    explanation:"put → puts"
+  },
+  {
+    question:"Hajun _____ in Korea. (bow)",
+    answer:"bows", hint:"주어가 한 사람이에요.",
+    explanation:"bow → bows"
+  },
+  {
+    question:"The wai _____ respect. (show)",
+    answer:"shows", hint:"The wai는 it으로 바꿀 수 있어요.",
+    explanation:"show → shows"
+  },
+  {
+    question:"She _____ English every day. (study)",
+    answer:"studies", hint:"자음 + y는 y를 i로 바꾸고 -es를 붙여요.",
+    explanation:"study → studies"
+  },
+  {
+    question:"He _____ to school every day. (go)",
+    answer:"goes", hint:"go에는 -es를 붙여요.",
+    explanation:"go → goes"
+  },
+  {
+    question:"Hajun _____ many friends. (have)",
+    answer:"has", hint:"have의 3인칭 단수형은 불규칙이에요.",
+    explanation:"have → has"
+  },
+  {
+    question:"People _____ hands in the USA. (shake)",
+    answer:"shake", hint:"People은 복수 주어예요.",
+    explanation:"복수 주어에는 동사원형을 사용해요."
+  },
+  {
+    question:"We _____ our breath. (share)",
+    answer:"share", hint:"주어가 we일 때는 동사원형을 써요.",
+    explanation:"We share our breath."
+  }
+].map(q => ({...q,type:"typing"}));
+
+const imperativeQuestions = [
+  {
+    type:"choice",
+    question:"‘걱정하지 마!’를 영어로 표현하면?",
+    options:["Don’t worry!","Doesn’t worry!","Not worries!","Don’t worries!"],
+    answer:"Don’t worry!",
+    hint:"부정 명령문은 Don’t + 동사원형이에요.",
+    explanation:"Don’t + worry → Don’t worry!"
+  },
+  {
+    type:"choice",
+    question:"‘우리 해 보자!’에 알맞은 표현은?",
+    options:["Let’s try it!","Let’s tries it!","Let me try it!","Don’t try it!"],
+    answer:"Let’s try it!",
+    hint:"함께 무엇을 하자고 제안할 때 Let’s를 사용해요.",
+    explanation:"Let’s + 동사원형은 ‘함께 ~하자’라는 뜻이에요."
+  },
+  {
+    type:"choice",
+    question:"Let me show you the hongi. 의 뜻은?",
+    options:[
+      "내가 홍이를 보여 줄게.",
+      "우리 홍이를 보여 주자.",
+      "홍이를 보여 주지 마.",
+      "너는 홍이를 보여 준다."
+    ],
+    answer:"내가 홍이를 보여 줄게.",
+    hint:"Let me는 말하는 사람 자신이 행동하겠다는 표현이에요.",
+    explanation:"Let me + 동사원형: 내가 ~할게."
+  },
+  {
+    type:"order",
+    question:"‘우리 악수하자!’가 되도록 배열하세요.",
+    tokens:["hands","Let’s","shake","!"],
+    answer:"Let’s shake hands !",
+    hint:"Let’s가 문장 맨 앞에 와요.",
+    explanation:"Let’s shake hands!"
+  },
+  {
+    type:"order",
+    question:"‘나를 봐.’가 되도록 배열하세요.",
+    tokens:["me","at","Look","."],
+    answer:"Look at me .",
+    hint:"긍정 명령문은 동사원형으로 시작해요.",
+    explanation:"Look at me."
+  },
+  {
+    type:"order",
+    question:"‘내가 보여 줄게.’가 되도록 배열하세요.",
+    tokens:["you","me","show","Let","."],
+    answer:"Let me show you .",
+    hint:"Let me + 동사원형 순서예요.",
+    explanation:"Let me show you."
+  },
+  {
+    type:"order",
+    question:"‘우리 간식을 나눠 먹자.’가 되도록 배열하세요.",
+    tokens:["snacks","share","Let’s","our","."],
+    answer:"Let’s share our snacks .",
+    hint:"Let’s 뒤에는 동사원형 share가 와요.",
+    explanation:"Let’s share our snacks."
+  },
+  {
+    type:"choice",
+    question:"다음 중 문법적으로 올바른 명령문은?",
+    options:["Put your hands together.","Puts your hands together.",
+             "Putting your hands together.","To put your hands together."],
+    answer:"Put your hands together.",
+    hint:"명령문은 동사원형으로 시작해요.",
+    explanation:"Put your hands together. 두 손을 모으세요."
+  }
+];
+
+// ========================================
+// 4. Storage and Utility Functions
+// ========================================
+
+const STORAGE_KEY = "helloWorldLearning_v1";
+const GUEST_KEY = "helloWorldGuestbook_v1";
+
+function readStorage(key,fallback) {
+  try {
+    const value = JSON.parse(localStorage.getItem(key));
+    return value ?? fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function writeStorage(key,value) {
+  try {
+    localStorage.setItem(key,JSON.stringify(value));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+let progress = readStorage(STORAGE_KEY,{
+  meaning:0,
+  spelling:0,
+  reading:0,
+  third:0,
+  imperative:0,
+  scenes:[]
+});
+
+let guests = readStorage(GUEST_KEY,[]);
+let page = "home";
+let vocabTab = "list";
+let readingTab = "story";
+let grammarTab = "lesson";
+let sceneIndex = 0;
+let quiz = null;
+let chosenTokens = [];
+let utterance = null;
+
+const app = document.getElementById("app");
+
+function esc(value) {
+  return String(value).replace(/[&<>"']/g,c=>({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[c]);
+}
+
+function shuffle(items) {
+  const result = [...items];
+  for(let i=result.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [result[i],result[j]]=[result[j],result[i]];
+  }
+  return result;
+}
+
+function normalize(text) {
+  return String(text)
+    .trim()
+    .toLowerCase()
+    .replace(/[’‘]/g,"'")
+    .replace(/\s+/g," ");
+}
+
+function percent(value) {
+  return Math.max(0,Math.min(100,Math.round(value || 0)));
+}
+
+function progressBar(value) {
+  return `<div class="progress">
+    <div style="width:${percent(value)}%"></div>
+  </div>`;
+}
+
+function saveProgress() {
+  writeStorage(STORAGE_KEY,progress);
+}
+
+function getProgress() {
+  return {
+    vocabulary:percent((progress.meaning+progress.spelling)/2),
+    reading:percent((progress.scenes.length/6*100+progress.reading)/2),
+    grammar:percent((progress.third+progress.imperative)/2)
+  };
+}
+
+// ========================================
+// 5. Audio
+// ========================================
+
+function speak(text) {
+  if(!("speechSynthesis" in window)){
+    alert("이 브라우저는 음성 재생을 지원하지 않습니다.");
+    return;
+  }
+  speechSynthesis.cancel();
+  utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = document.getElementById("accent").value;
+  utterance.rate = Number(document.getElementById("speed").value);
+
+  const voices = speechSynthesis.getVoices();
+  const voice = voices.find(v=>v.lang===utterance.lang);
+  if(voice) utterance.voice=voice;
+
+  utterance.onerror = e=>{
+    if(!["interrupted","canceled"].includes(e.error)){
+      alert("음성을 재생할 수 없습니다. 브라우저의 영어 음성 설정을 확인해 주세요.");
+    }
+  };
+
+  speechSynthesis.speak(utterance);
+}
+
+function stopAudio() {
+  if("speechSynthesis" in window) speechSynthesis.cancel();
+}
+
+function pauseAudio() {
+  if("speechSynthesis" in window) speechSynthesis.pause();
+}
+
+function resumeAudio() {
+  if("speechSynthesis" in window) speechSynthesis.resume();
+}
+
+function audioButton(text,label="🔊 듣기") {
+  return `<button class="secondary"
+    data-speech="${esc(text)}"
+    onclick="speak(this.dataset.speech)">${label}</button>`;
+}
+
+// ========================================
+// 6. Navigation
+// ========================================
+
+function go(target) {
+  stopAudio();
+  page=target;
+  quiz=null;
+
+  document.querySelectorAll("nav button").forEach(button=>{
+    button.classList.toggle("active",button.dataset.page===target);
+  });
+
+  if(target==="home") renderHome();
+  if(target==="instruction") renderInstruction();
+  if(target==="vocabulary") renderVocabulary();
+  if(target==="reading") renderReading();
+  if(target==="grammar") renderGrammar();
+  if(target==="guestbook") renderGuestbook();
+
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function setTab(section,tab) {
+  stopAudio();
+  quiz=null;
+
+  if(section==="vocabulary"){
+    vocabTab=tab;
+    renderVocabulary();
+  }
+  if(section==="reading"){
+    readingTab=tab;
+    renderReading();
+  }
+  if(section==="grammar"){
+    grammarTab=tab;
+    renderGrammar();
+  }
+}
+
+function tabButton(section,value,label,current) {
+  return `<button class="${value===current?"active":""}"
+    onclick="setTab('${section}','${value}')">${label}</button>`;
+}
+
+// ========================================
+// 7. Home
+// ========================================
+
+function renderHome() {
+  const p=getProgress();
+  const total=percent((p.vocabulary+p.reading+p.grammar)/3);
+
+  app.innerHTML=`
+    <section class="hero">
+      <div class="hero-icon">🌎 ✈️</div>
+      <h1>Hello Around the World!</h1>
+      <p>세계 여러 나라의 친구들은 어떻게 인사할까요?</p>
+      <p>하준이와 함께 국제 청소년 캠프로 떠나 봐요!</p>
+      <button onclick="go('instruction')">Start Your Journey →</button>
+    </section>
+
+    <section class="card">
+      <h2>🎯 Learning Objectives</h2>
+      <div class="rule">
+        다양한 나라의 인사말과 인사문화를 이해하고
+        관련 영어표현을 실제 의사소통에 활용할 수 있다.
+      </div>
+      <ol>
+        <li>여러 나라의 인사말과 관련 영어 어휘의 의미를 이해할 수 있다.</li>
+        <li>본문을 읽고 나라별 인사 문화의 특징을 파악할 수 있다.</li>
+        <li>본문에 사용된 주요 문법을 이해하고 문장에 적용할 수 있다.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <div class="row between">
+        <h3>🚀 My Learning Progress</h3>
+        <strong>${total}%</strong>
+      </div>
+      ${progressBar(total)}
+      <p class="muted">장면 학습 완료 여부와 각 퀴즈의 최고 정답률을 반영합니다.</p>
+    </section>
+
+    <div class="grid">
+      <section class="card menu-card" onclick="go('vocabulary')">
+        <div class="big-icon">🗂️</div>
+        <h3>Vocabulary</h3>
+        <p>14개의 핵심 어휘를 학습해요.</p>
+        ${progressBar(p.vocabulary)}
+        <strong>${p.vocabulary}%</strong>
+      </section>
+
+      <section class="card menu-card" onclick="go('reading')">
+        <div class="big-icon">🌍</div>
+        <h3>Reading</h3>
+        <p>6개의 장면으로 인사 문화를 배워요.</p>
+        ${progressBar(p.reading)}
+        <strong>${p.reading}%</strong>
+      </section>
+
+      <section class="card menu-card" onclick="go('grammar')">
+        <div class="big-icon">✏️</div>
+        <h3>Grammar</h3>
+        <p>문법 규칙을 배우고 문장에 적용해요.</p>
+        ${progressBar(p.grammar)}
+        <strong>${p.grammar}%</strong>
+      </section>
+    </div>
+
+    <section class="card" style="margin-top:20px">
+      <h3>🗺️ Our Destinations</h3>
+      <div class="grid">
+        <div class="example">🇰🇷 Korea<br><strong>Bow</strong></div>
+        <div class="example">🇺🇸 The USA<br><strong>Shake hands</strong></div>
+        <div class="example">🇫🇷 France<br><strong>La bise</strong></div>
+        <div class="example">🇳🇿 New Zealand<br><strong>Hongi</strong></div>
+        <div class="example">🇹🇭 Thailand<br><strong>Wai</strong></div>
+      </div>
+      <p class="muted">
+        인사법은 지역, 상황, 사람에 따라 달라질 수 있어요.
+        신체 접촉이 포함된 인사법은 상대방의 의사를 존중해야 해요.
+      </p>
+    </section>`;
+}
+
+// ========================================
+// 8. Instruction
+// ========================================
+
+function renderInstruction() {
+  app.innerHTML=`
+    <h2>📖 How to Use This App</h2>
+    <div class="card">
+      <h3>STEP 1. 🗂️ Vocabulary</h3>
+      <p>단어 목록에서 뜻과 예문을 확인하고 발음을 들어 보세요.</p>
+      <p>Meaning Test에서는 영어 단어의 뜻을 선택하고,
+      Spelling Test에서는 발음을 듣고 철자를 입력하세요.</p>
+      <button class="primary" onclick="go('vocabulary')">Go to Vocabulary</button>
+    </div>
+
+    <div class="card">
+      <h3>STEP 2. 🌍 Reading</h3>
+      <p>Scene 1부터 Scene 6까지 이야기를 읽어 보세요.</p>
+      <p>그림을 보고 내용을 예상한 후 전체 듣기와 문장별 듣기를 활용하세요.
+      이해하기 어려운 문장은 번역을 확인할 수 있어요.</p>
+      <p>각 장면을 공부한 후 학습 완료 버튼을 누르고 독해 퀴즈를 풀어 보세요.</p>
+      <button class="primary" onclick="go('reading')">Go to Reading</button>
+    </div>
+
+    <div class="card">
+      <h3>STEP 3. ✏️ Grammar</h3>
+      <p>3인칭 단수 현재형과 명령문, Let’s 표현의 규칙을 공부하세요.</p>
+      <p>빈칸 채우기, 선택형, 문장 배열 문제를 풀어 보세요.</p>
+      <button class="primary" onclick="go('grammar')">Go to Grammar</button>
+    </div>
+
+    <div class="card">
+      <h3>STEP 4. 💌 Guestbook</h3>
+      <p>가장 기억에 남는 인사 문화와 오늘 배운 표현을 기록해 보세요.</p>
+      <p>예: I like the wai. It shows respect.</p>
+      <button class="primary" onclick="go('guestbook')">Go to Guestbook</button>
+    </div>
+
+    <div class="card">
+      <h3>💡 Quiz Rules</h3>
+      <p>정답이면 해설을 확인할 수 있어요.
+      첫 번째 오답에는 힌트가 제공되고, 두 번째 오답에는 정답과 해설이 제공돼요.</p>
+      <p>퀴즈가 끝나면 틀렸던 문제만 다시 풀 수 있어요.</p>
+    </div>`;
+}
+
+// ========================================
+// 9. Vocabulary
+// ========================================
+
+function renderVocabulary() {
+  app.innerHTML=`
+    <h2>🗂️ Vocabulary</h2>
+    <p class="muted">Learn 14 key words and expressions!</p>
+    <div class="tabs">
+      ${tabButton("vocabulary","list","📚 Word List",vocabTab)}
+      ${tabButton("vocabulary","meaning","🎯 Meaning Test",vocabTab)}
+      ${tabButton("vocabulary","spelling","🎧 Spelling Test",vocabTab)}
+    </div>
+    <div id="sectionContent"></div>`;
+
+  const content=document.getElementById("sectionContent");
+
+  if(vocabTab==="list"){
+    content.innerHTML=`
+      <div class="row between" style="margin:15px 0">
+        <span>총 ${words.length}개 어휘</span>
+        ${audioButton(words.map(w=>w.word).join(". "),"🔊 전체 단어 듣기")}
+      </div>
+      <div class="grid">
+        ${words.map((w,i)=>`
+          <div class="card">
+            <div class="row between">
+              <span class="tag">Word ${i+1}</span>
+              ${audioButton(w.word,"🔊")}
+            </div>
+            <div class="word">${esc(w.word)}</div>
+            <span class="tag">${w.pos}</span>
+            <p><strong>${esc(w.meaning)}</strong></p>
+            <div class="example">
+              ${esc(w.example)}
+              <p class="muted">${esc(w.translation)}</p>
+              ${audioButton(w.example,"🔊 예문 듣기")}
+            </div>
+          </div>`).join("")}
+      </div>
+      <div class="center" style="margin-top:20px">
+        <button class="primary" onclick="setTab('vocabulary','meaning')">
+          뜻 테스트 시작 →
+        </button>
+      </div>`;
+  }
+
+  if(vocabTab==="meaning"){
+    content.innerHTML=`
+      <div class="card center">
+        <div class="big-icon">🎯</div>
+        <h2>Meaning Test</h2>
+        <p>영어 단어를 보고 알맞은 한국어 뜻을 선택하세요.</p>
+        <p>총 14문제 · 무작위 출제</p>
+        <button class="primary" onclick="startQuiz('meaning')">Start Quiz</button>
+      </div>`;
+  }
+
+  if(vocabTab==="spelling"){
+    content.innerHTML=`
+      <div class="card center">
+        <div class="big-icon">🎧</div>
+        <h2>Spelling Test</h2>
+        <p>영어 발음을 듣고 정확한 철자를 입력하세요.</p>
+        <p>숙어는 단어 사이에 띄어쓰기를 해 주세요.</p>
+        <p>총 14문제 · 무작위 출제</p>
+        <button class="primary" onclick="startQuiz('spelling')">Start Quiz</button>
+      </div>`;
+  }
+}
+
+// ========================================
+// 10. Reading Illustrations
+// ========================================
+
+function person(x,y,shirt,skin="#efbc91",flip=false){
+  return `
+  <g transform="translate(${x},${y}) scale(${flip?-1:1},1)">
+    <rect x="-31" y="4" width="62" height="80" rx="20" fill="${shirt}"/>
+    <circle cx="0" cy="-28" r="32" fill="${skin}"/>
+    <path d="M-31 -32 Q-30 -76 7 -60 Q37 -58 31 -25 Q14 -48 -10 -42Z"
+      fill="#343a4a"/>
+    <circle cx="-10" cy="-27" r="3" fill="#303746"/>
+    <circle cx="12" cy="-27" r="3" fill="#303746"/>
+    <path d="M-9 -11 Q0 -3 10 -11" stroke="#704a40"
+      stroke-width="2.5" fill="none"/>
+    <rect x="-23" y="80" width="18" height="48" rx="8" fill="#344c69"/>
+    <rect x="5" y="80" width="18" height="48" rx="8" fill="#344c69"/>
+  </g>`;
+}
+
+function sceneArt(scene) {
+  let background=`
+    <rect width="720" height="300" fill="#dcefff"/>
+    <circle cx="610" cy="48" r="29" fill="#ffe29a"/>
+    <path d="M0 225 Q180 160 360 220 T720 210 V300 H0Z" fill="#a8d8ac"/>
+    <path d="M0 255 Q200 205 400 250 T720 240 V300 H0Z" fill="#7fc89a"/>`;
+
+  let art="";
+
+  if(scene.art==="camp"){
+    art=`
+      <path d="M60 235 L155 90 L250 235Z" fill="#f2ae58"/>
+      <path d="M118 235 L155 163 L192 235Z" fill="#aa7446"/>
+      ${person(320,150,"#3975dc")}
+      ${person(440,150,"#eaa256","#c98d65")}
+      ${person(560,150,"#a38bd6","#edbd99")}
+      <path d="M260 25 Q450 90 650 25" stroke="#60758e" fill="none" stroke-width="3"/>
+      <path d="M300 38 L325 80 L350 50Z" fill="#f08c8c"/>
+      <path d="M400 57 L425 99 L450 58Z" fill="#f2c85d"/>
+      <path d="M510 55 L535 95 L560 43Z" fill="#8e9de3"/>`;
+  }
+
+  if(scene.art==="handshake"){
+    art=`
+      ${person(235,140,"#3975dc")}
+      ${person(485,140,"#f0a35c","#f2c6a0",true)}
+      <path d="M260 170 L320 195 L356 180" stroke="#efbc91"
+        stroke-width="19" stroke-linecap="round" fill="none"/>
+      <path d="M460 170 L400 195 L356 180" stroke="#f2c6a0"
+        stroke-width="19" stroke-linecap="round" fill="none"/>
+      <ellipse cx="358" cy="181" rx="20" ry="12" fill="#e7b188"/>`;
+  }
+
+  if(scene.art==="cheek"){
+    art=`
+      ${person(326,145,"#3975dc")}
+      ${person(390,145,"#c58ad6","#f3c6a4",true)}
+      <circle cx="352" cy="120" r="8" fill="#e9959b" opacity=".8"/>
+      <circle cx="365" cy="120" r="8" fill="#e9959b" opacity=".8"/>
+      <path d="M290 65 Q360 35 430 65" stroke="#a7a0cc"
+        stroke-width="3" fill="none" stroke-dasharray="6 7"/>`;
+  }
+
+  if(scene.art==="hongi"){
+    art=`
+      ${person(324,145,"#3975dc")}
+      ${person(386,145,"#31977e","#b98158",true)}
+      <path d="M347 110 L356 120 L347 125" fill="#efbc91"/>
+      <path d="M363 110 L354 120 L363 125" fill="#b98158"/>
+      <path d="M330 65 Q355 42 380 65" stroke="#5daaa4"
+        stroke-width="3" fill="none"/>`;
+  }
+
+  if(scene.art==="wai"){
+    art=`
+      ${person(245,140,"#3975dc")}
+      ${person(475,140,"#e9a54b","#dca478")}
+      <g stroke="#efbc91" stroke-width="16" stroke-linecap="round" fill="none">
+        <path d="M218 165 L233 192 L243 148"/>
+        <path d="M272 165 L257 192 L247 148"/>
+      </g>
+      <g stroke="#dca478" stroke-width="16" stroke-linecap="round" fill="none">
+        <path d="M448 165 L463 192 L473 148"/>
+        <path d="M502 165 L487 192 L477 148"/>
+      </g>`;
+  }
+
+  if(scene.art==="fire"){
+    background=`
+      <rect width="720" height="300" fill="#233b65"/>
+      <circle cx="620" cy="55" r="30" fill="#f8e8b6"/>
+      <g fill="#fff3cc">
+        <circle cx="90" cy="45" r="3"/>
+        <circle cx="170" cy="80" r="3"/>
+        <circle cx="300" cy="30" r="4"/>
+        <circle cx="470" cy="65" r="3"/>
+        <circle cx="550" cy="25" r="3"/>
+      </g>
+      <rect y="240" width="720" height="60" fill="#47665c"/>`;
+
+    art=`
+      ${person(100,145,"#3975dc")}
+      ${person(215,145,"#eaa256")}
+      ${person(505,145,"#a38bd6","#f3c6a4")}
+      ${person(620,145,"#31977e","#b98158")}
+      <ellipse cx="360" cy="245" rx="90" ry="20" fill="#f5b05a" opacity=".3"/>
+      <path d="M320 255 L400 235 M320 235 L400 255"
+        stroke="#92613f" stroke-width="13" stroke-linecap="round"/>
+      <path d="M360 245 Q310 220 345 180 Q340 210 365 160
+        Q410 210 385 245Z" fill="#f59a45"/>
+      <path d="M360 245 Q340 225 366 200 Q388 225 375 245Z"
+        fill="#ffe17c"/>`;
+  }
+
+  return `<svg viewBox="0 0 720 300" role="img"
+    aria-label="${esc(scene.title)} 장면의 학습용 삽화">
+    ${background}${art}
+  </svg>`;
+}
+
+// ========================================
+// 11. Reading
+// ========================================
+
+function renderReading() {
+  app.innerHTML=`
+    <h2>🌍 Reading</h2>
+    <p class="muted">Hello Around the World</p>
+    <div class="tabs">
+      ${tabButton("reading","story","📖 Read the Story",readingTab)}
+      ${tabButton("reading","quiz","🎯 Reading Quiz",readingTab)}
+    </div>
+    <div id="sectionContent"></div>`;
+
+  if(readingTab==="story") renderScene();
+
+  if(readingTab==="quiz"){
+    document.getElementById("sectionContent").innerHTML=`
+      <div class="card center">
+        <div class="big-icon">🌏</div>
+        <h2>Reading Comprehension</h2>
+        <p>본문의 내용을 얼마나 잘 이해했는지 확인해 보세요.</p>
+        <p>총 10문제 · 객관식 및 True / False</p>
+        <button class="primary" onclick="startQuiz('reading')">Start Quiz</button>
+      </div>`;
+  }
+}
+
+function changeScene(index) {
+  if(index<0 || index>=scenes.length) return;
+  stopAudio();
+  sceneIndex=index;
+  renderScene();
+}
+
+function toggleTranslation(id) {
+  document.getElementById(id).classList.toggle("hidden");
+}
+
+function completeScene() {
+  if(!progress.scenes.includes(sceneIndex)){
+    progress.scenes.push(sceneIndex);
+    saveProgress();
+  }
+  renderScene();
+}
+
+function renderScene() {
+  const scene=scenes[sceneIndex];
+  const fullText=scene.sentences.map(s=>s[0]).join(" ");
+  const fullTranslation=scene.sentences.map(s=>s[1]).join(" ");
+  const done=progress.scenes.includes(sceneIndex);
+
+  document.getElementById("sectionContent").innerHTML=`
+    <div class="tabs">
+      ${scenes.map((s,i)=>`
+        <button class="${i===sceneIndex?"active":""}"
+          onclick="changeScene(${i})">
+          ${s.flag} Scene ${i+1}
+          ${progress.scenes.includes(i)?" ✓":""}
+        </button>`).join("")}
+    </div>
+
+    <div class="card">
+      <div class="row between">
+        <span class="tag">Scene ${sceneIndex+1} / 6</span>
+        <span class="muted">${progress.scenes.length}/6 학습 완료</span>
+      </div>
+      ${progressBar(progress.scenes.length/6*100)}
+      <h2>${scene.flag} ${scene.title}</h2>
+      <p>${scene.country}</p>
+
+      <div class="scene-art">${sceneArt(scene)}</div>
+      <div class="center">
+        <h3>${esc(scene.greeting)}</h3>
+      </div>
+
+      <h3>📖 Full Reading</h3>
+      <div class="row">
+        ${audioButton(fullText,"🔊 전체 듣기")}
+        <button class="neutral" onclick="pauseAudio()">⏸</button>
+        <button class="neutral" onclick="resumeAudio()">▶</button>
+        <button class="neutral" onclick="stopAudio()">⏹</button>
+        <button class="secondary" onclick="toggleTranslation('fullTranslation')">
+          🇰🇷 전체 번역 보기 / 숨기기
+        </button>
+      </div>
+
+      <p class="reading-text">${esc(fullText)}</p>
+      <div id="fullTranslation" class="translation hidden">
+        ${esc(fullTranslation)}
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>🎧 Sentence by Sentence</h3>
+      <p class="muted">한 문장씩 듣고 의미를 확인해 보세요.</p>
+      ${scene.sentences.map((s,i)=>`
+        <div class="sentence">
+          <span class="tag">Sentence ${i+1}</span>
+          <p>${esc(s[0])}</p>
+          <div class="row">
+            ${audioButton(s[0])}
+            <button class="neutral" onclick="pauseAudio()">⏸</button>
+            <button class="neutral" onclick="resumeAudio()">▶</button>
+            <button class="secondary" onclick="toggleTranslation('sentence${i}')">
+              번역 보기 / 숨기기
+            </button>
+          </div>
+          <div id="sentence${i}" class="translation hidden">${esc(s[1])}</div>
+        </div>`).join("")}
+    </div>
+
+    <div class="card">
+      <div class="row between">
+        <button class="neutral" ${sceneIndex===0?"disabled":""}
+          onclick="changeScene(${sceneIndex-1})">← Previous</button>
+        <button class="primary" ${done?"disabled":""}
+          onclick="completeScene()">
+          ${done?"✓ 학습 완료":"✓ 이 장면 학습 완료"}
+        </button>
+        ${sceneIndex<5?
+          `<button class="primary" onclick="changeScene(${sceneIndex+1})">
+            Next Scene →
+          </button>`:
+          `<button class="primary" onclick="setTab('reading','quiz')">
+            Reading Quiz →
+          </button>`}
+      </div>
+    </div>`;
+}
+
+// ========================================
+// 12. Grammar
+// ========================================
+
+function renderGrammar() {
+  app.innerHTML=`
+    <h2>✏️ Grammar</h2>
+    <p class="muted">Discover grammar in the story!</p>
+    <div class="tabs">
+      ${tabButton("grammar","lesson","📘 Grammar Lesson",grammarTab)}
+      ${tabButton("grammar","third","✍️ 3인칭 단수 Quiz",grammarTab)}
+      ${tabButton("grammar","imperative","🧩 명령문 Quiz",grammarTab)}
+    </div>
+    <div id="sectionContent"></div>`;
+
+  const content=document.getElementById("sectionContent");
+
+  if(grammarTab==="lesson"){
+    content.innerHTML=`
+      <div class="card">
+        <span class="tag">Grammar Point 1</span>
+        <h2>일반동사의 3인칭 단수 현재형</h2>
+
+        <div class="example">
+          In the USA, people <strong>shake</strong> hands.<br>
+          Ethan <strong style="color:#3975dc">shakes</strong> Hajun’s hand.<br>
+          Chloé <strong style="color:#3975dc">touches</strong> her cheek to his cheek.<br>
+          Ploy <strong style="color:#3975dc">puts</strong> her hands together.
+        </div>
+
+        <div class="rule">
+          주어가 3인칭 단수(he, she, it, Ethan 등)이고
+          현재의 행동이나 사실을 나타낼 때 일반동사에
+          <strong>-s 또는 -es</strong>를 붙여요.
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <tr><th>규칙</th><th>예시</th></tr>
+            <tr><td>대부분 + -s</td><td>bow → bows<br>shake → shakes</td></tr>
+            <tr><td>-s, -sh, -ch, -x 등 + -es</td><td>touch → touches<br>wash → washes</td></tr>
+            <tr><td>일부 -o로 끝나는 동사 + -es</td><td>go → goes<br>do → does</td></tr>
+            <tr><td>자음 + y → y를 i로 + -es</td><td>study → studies</td></tr>
+            <tr><td>불규칙</td><td>have → has</td></tr>
+          </table>
+        </div>
+
+        <h3>💡 Compare</h3>
+        <div class="example">
+          I bow. / We bow. / They bow.<br>
+          He <strong>bows.</strong> / She <strong>bows.</strong>
+        </div>
+        <p>모음 + y로 끝나는 동사는 -s만 붙여요. (play → plays)</p>
+        <button class="primary" onclick="setTab('grammar','third')">
+          3인칭 단수 Quiz →
+        </button>
+      </div>
+
+      <div class="card">
+        <span class="tag">Grammar Point 2</span>
+        <h2>명령문과 Let’s</h2>
+
+        <div class="example">
+          <strong>Don’t worry!</strong><br>
+          <strong>Let me show</strong> you the hongi.<br>
+          <strong>Let’s try</strong> it!
+        </div>
+
+        <div class="rule">
+          명령문은 주어 you를 보통 생략하고 동사원형으로 시작해요.
+          Let’s는 함께 행동하자고 제안하는 표현이에요.
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <tr><th>형태</th><th>뜻</th><th>예시</th></tr>
+            <tr><td>동사원형 ~</td><td>~해라</td><td>Look at me.</td></tr>
+            <tr><td>Don’t + 동사원형</td><td>~하지 마라</td><td>Don’t worry.</td></tr>
+            <tr><td>Let me + 동사원형</td><td>내가 ~할게</td><td>Let me show you.</td></tr>
+            <tr><td>Let’s + 동사원형</td><td>함께 ~하자</td><td>Let’s try it!</td></tr>
+          </table>
+        </div>
+
+        <h3>🔊 Listen and Repeat</h3>
+        ${["Look at me.","Don’t worry.","Let me show you.","Let’s try it!"]
+          .map(s=>`<div class="sentence row between">
+            <strong>${esc(s)}</strong>${audioButton(s)}
+          </div>`).join("")}
+
+        <button class="primary" style="margin-top:15px"
+          onclick="setTab('grammar','imperative')">
+          명령문 Quiz →
+        </button>
+      </div>`;
+  }
+
+  if(grammarTab==="third"){
+    content.innerHTML=`
+      <div class="card center">
+        <div class="big-icon">✍️</div>
+        <h2>Third-Person Singular Quiz</h2>
+        <p>주어에 알맞은 동사의 형태를 빈칸에 입력하세요.</p>
+        <p>총 10문제</p>
+        <button class="primary" onclick="startQuiz('third')">Start Quiz</button>
+      </div>`;
+  }
+
+  if(grammarTab==="imperative"){
+    content.innerHTML=`
+      <div class="card center">
+        <div class="big-icon">🧩</div>
+        <h2>Imperatives & Let’s Quiz</h2>
+        <p>알맞은 표현을 선택하거나 단어를 올바른 순서로 배열하세요.</p>
+        <p>총 8문제</p>
+        <button class="primary" onclick="startQuiz('imperative')">Start Quiz</button>
+      </div>`;
+  }
+}
+
+// ========================================
+// 13. Shared Quiz Engine
+// ========================================
+
+const quizNames={
+  meaning:"Meaning Test",
+  spelling:"Spelling Test",
+  reading:"Reading Quiz",
+  third:"Third-Person Singular Quiz",
+  imperative:"Imperatives & Let’s Quiz"
+};
+
+function makeQuestions(mode) {
+  if(mode==="meaning"){
+    return words.map(w=>({
+      type:"choice",
+      question:w.word,
+      audio:w.word,
+      options:shuffle([
+        w.meaning,
+        ...shuffle(words.filter(v=>v.word!==w.word))
+          .slice(0,3).map(v=>v.meaning)
+      ]),
+      answer:w.meaning,
+      hint:`품사: ${w.pos} / 예문: ${w.example}`,
+      explanation:`${w.word}: ${w.meaning} — ${w.translation}`
+    }));
+  }
+
+  if(mode==="spelling"){
+    return words.map(w=>({
+      type:"typing",
+      question:"발음을 듣고 영어 단어를 입력하세요.",
+      audio:w.word,
+      answer:w.word,
+      hint:`뜻: ${w.meaning} / 첫 글자: ${w.word[0]}`,
+      explanation:`${w.word}: ${w.meaning}`
+    }));
+  }
+
+  if(mode==="reading") return readingQuestions;
+  if(mode==="third") return thirdPersonQuestions;
+  if(mode==="imperative") return imperativeQuestions;
+  return [];
+}
+
+function startQuiz(mode,reviewQuestions=null) {
+  stopAudio();
+
+  const questions=shuffle(reviewQuestions || makeQuestions(mode))
+    .map(q=>({
+      ...q,
+      options:q.options?shuffle(q.options):undefined,
+      tokens:q.tokens?shuffle(q.tokens):undefined
+    }));
+
+  quiz={
+    mode,
+    questions,
+    index:0,
+    attempts:0,
+    score:0,
+    firstCorrect:0,
+    wrong:[],
+    answered:false,
+    review:reviewQuestions!==null
+  };
+
+  renderQuestion();
+}
+
+function renderQuestion() {
+  stopAudio();
+
+  const q=quiz.questions[quiz.index];
+  quiz.attempts=0;
+  quiz.answered=false;
+  chosenTokens=[];
+
+  let questionUI="";
+
+  if(q.type==="choice"){
+    questionUI=`<div class="options">
+      ${q.options.map((option,i)=>`
+        <button class="option"
+          onclick="checkChoice(${i},this)">${esc(option)}</button>
+      `).join("")}
+    </div>`;
+  }
+
+  if(q.type==="typing"){
+    questionUI=`
+      <form onsubmit="event.preventDefault();checkTyping()">
+        <input type="text" id="typedAnswer"
+          placeholder="Type your answer..."
+          autocomplete="off" autocapitalize="none"
+          spellcheck="false" aria-label="영어 정답 입력">
+        <button class="primary" type="submit" style="margin-top:12px">
+          Check Answer
+        </button>
+      </form>`;
+  }
+
+  if(q.type==="order"){
+    questionUI=`
+      <p class="muted">단어를 눌러 문장을 완성하세요.</p>
+      <div id="answerArea" class="answer-area row"></div>
+      <div id="tokenArea" class="row"></div>
+      <div class="row" style="margin-top:18px">
+        <button class="neutral" onclick="resetTokens()">↺ 다시 배열</button>
+        <button class="primary" onclick="checkOrder()">Check Answer</button>
+      </div>`;
+  }
+
+  document.getElementById("sectionContent").innerHTML=`
+    <div class="card quiz">
+      <div class="row between">
+        <span class="tag">${quizNames[quiz.mode]} ${quiz.review?"· Review":""}</span>
+        <span>${quiz.index+1} / ${quiz.questions.length}</span>
+      </div>
+      ${progressBar(quiz.index/quiz.questions.length*100)}
+
+      <div class="question">${esc(q.question)}</div>
+
+      ${q.audio?`<div style="margin-bottom:20px">
+        ${audioButton(q.audio,"🔊 발음 듣기")}
+      </div>`:""}
+
+      ${questionUI}
+
+      <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+
+      <div class="row between" style="margin-top:20px">
+        <button class="neutral" onclick="exitQuiz()">퀴즈 나가기</button>
+        <button id="nextQuestion" class="primary hidden" onclick="nextQuestion()">
+          ${quiz.index===quiz.questions.length-1?"See Results":"Next Question →"}
+        </button>
+      </div>
+    </div>`;
+
+  if(q.type==="order") renderTokens();
+}
+
+function checkChoice(index,button) {
+  if(!quiz || quiz.answered) return;
+  const q=quiz.questions[quiz.index];
+  const correct=normalize(q.options[index])===normalize(q.answer);
+  button.classList.add(correct?"correct":"wrong");
+
+  if(!correct) button.disabled=true;
+  checkAnswer(q.options[index]);
+}
+
+function checkTyping() {
+  if(!quiz || quiz.answered) return;
+  const input=document.getElementById("typedAnswer");
+  if(!input.value.trim()){
+    showFeedback("hint","영어 단어 또는 동사의 형태를 입력해 주세요.");
+    return;
+  }
+  checkAnswer(input.value);
+}
+
+function renderTokens() {
+  const q=quiz.questions[quiz.index];
+
+  document.getElementById("tokenArea").innerHTML=q.tokens
+    .map((token,i)=>chosenTokens.includes(i)?"":`
+      <button class="token" onclick="chooseToken(${i})">${esc(token)}</button>
+    `).join("");
+
+  document.getElementById("answerArea").innerHTML=
+    chosenTokens.length===0?
+    `<span class="muted">여기에 문장을 만들어 보세요.</span>`:
+    chosenTokens.map((index,i)=>`
+      <button class="token" onclick="removeToken(${i})">
+        ${esc(q.tokens[index])}
+      </button>`).join("");
+}
+
+function chooseToken(index) {
+  if(quiz.answered || chosenTokens.includes(index)) return;
+  chosenTokens.push(index);
+  renderTokens();
+}
+
+function removeToken(index) {
+  if(quiz.answered) return;
+  chosenTokens.splice(index,1);
+  renderTokens();
+}
+
+function resetTokens() {
+  if(quiz.answered) return;
+  chosenTokens=[];
+  renderTokens();
+}
+
+function checkOrder() {
+  if(!quiz || quiz.answered) return;
+  const q=quiz.questions[quiz.index];
+
+  if(chosenTokens.length!==q.tokens.length){
+    showFeedback("hint","모든 단어를 사용해 문장을 완성해 주세요.");
+    return;
+  }
+
+  checkAnswer(chosenTokens.map(i=>q.tokens[i]).join(" "));
+}
+
+function showFeedback(type,message) {
+  const feedback=document.getElementById("feedback");
+  feedback.className="feedback "+type;
+  feedback.innerHTML=message;
+}
+
+function checkAnswer(answer) {
+  if(!quiz || quiz.answered) return;
+
+  const q=quiz.questions[quiz.index];
+  const correct=normalize(answer)===normalize(q.answer);
+  quiz.attempts++;
+
+  if(correct){
+    quiz.score++;
+    if(quiz.attempts===1) quiz.firstCorrect++;
+
+    showFeedback("good",`
+      <strong>Good job! 💯</strong><br>
+      ${esc(q.explanation)}
+    `);
+    finishQuestion();
+    return;
+  }
+
+  if(!quiz.wrong.includes(q)) quiz.wrong.push(q);
+
+  if(quiz.attempts===1){
+    showFeedback("hint",`
+      <strong>Try again! 💡</strong><br>
+      ${esc(q.hint)}
+    `);
+  } else {
+    showFeedback("bad",`
+      <strong>Nice try! Keep learning. 🌱</strong><br>
+      정답: <strong>${esc(q.answer.replace(/\s+([.!?])/g,"$1"))}</strong><br>
+      ${esc(q.explanation)}
+    `);
+    finishQuestion();
+  }
+}
+
+function finishQuestion() {
+  quiz.answered=true;
+
+  document.querySelectorAll(
+    ".quiz .option,.quiz input,.quiz form button,.quiz .token"
+  ).forEach(el=>el.disabled=true);
+
+  const q=quiz.questions[quiz.index];
+
+  if(q.type==="choice"){
+    document.querySelectorAll(".quiz .option").forEach((el,i)=>{
+      if(normalize(q.options[i])===normalize(q.answer)){
+        el.classList.add("correct");
+      }
+    });
+  }
+
+  document.getElementById("nextQuestion").classList.remove("hidden");
+}
+
+function nextQuestion() {
+  if(!quiz || !quiz.answered) return;
+  quiz.index++;
+  if(quiz.index>=quiz.questions.length) renderResults();
+  else renderQuestion();
+}
+
+function exitQuiz() {
+  if(!confirm("현재 퀴즈를 종료할까요? 완료하지 않은 퀴즈는 저장되지 않습니다.")) return;
+  stopAudio();
+  quiz=null;
+
+  if(page==="vocabulary") renderVocabulary();
+  if(page==="reading") renderReading();
+  if(page==="grammar") renderGrammar();
+}
+
+function renderResults() {
+  const total=quiz.questions.length;
+  const accuracy=percent(quiz.score/total*100);
+
+  if(!quiz.review){
+    progress[quiz.mode]=Math.max(progress[quiz.mode]||0,accuracy);
+    saveProgress();
+  }
+
+  document.getElementById("sectionContent").innerHTML=`
+    <div class="card quiz center">
+      <div class="big-icon">${accuracy===100?"🏆":"🌟"}</div>
+      <h2>Quiz Complete!</h2>
+      <div class="score">${accuracy}%</div>
+      <p>최종 정답: ${quiz.score} / ${total}</p>
+      <p>첫 시도 정답: ${quiz.firstCorrect} / ${total}</p>
+      <p>복습할 문제: ${quiz.wrong.length}개</p>
+      <p>${accuracy===100?
+        "Excellent work! 모든 문제를 해결했어요.":
+        "Well done! 어려웠던 문제를 다시 연습해 봐요."}</p>
+
+      <div class="row" style="justify-content:center">
+        ${quiz.wrong.length?
+          `<button class="primary" onclick="reviewWrong()">🔁 오답 다시 풀기</button>`:""}
+        <button class="secondary" onclick="restartQuiz()">전체 다시 풀기</button>
+        <button class="neutral" onclick="go('home')">🏠 Home</button>
+      </div>
+    </div>
+
+    ${quiz.wrong.length?`
+      <div class="card">
+        <h3>📝 My Review Notes</h3>
+        ${quiz.wrong.map((q,i)=>`
+          <div class="sentence">
+            <strong>${i+1}. ${esc(q.question)}</strong>
+            <p>정답: <strong style="color:#16865c">
+              ${esc(q.answer.replace(/\s+([.!?])/g,"$1"))}
+            </strong></p>
+            <p class="muted">${esc(q.explanation)}</p>
+            ${q.audio?audioButton(q.audio):""}
+          </div>`).join("")}
+      </div>`:""}`;
+}
+
+function reviewWrong() {
+  const mode=quiz.mode;
+  const wrong=[...quiz.wrong];
+  if(wrong.length) startQuiz(mode,wrong);
+}
+
+function restartQuiz() {
+  startQuiz(quiz.mode);
+}
+
+// ========================================
+// 14. Guestbook
+// ========================================
+
+function renderGuestbook() {
+  app.innerHTML=`
+    <h2>💌 Guestbook</h2>
+    <p>오늘 배운 인사 문화와 영어 표현을 기록해 보세요!</p>
+
+    <div class="card">
+      <h3>✈️ My Travel Diary</h3>
+      <div class="example">
+        <strong>Sentence Starters</strong><br>
+        My favorite greeting is _____.<br>
+        I learned about _____.<br>
+        In _____, people _____.<br>
+        Let’s respect different cultures!
+      </div>
+
+      <form onsubmit="event.preventDefault();addGuest()">
+        <p><label for="guestName">별명</label></p>
+        <input id="guestName" type="text" maxlength="20"
+          placeholder="영어 별명 또는 닉네임" required>
+
+        <p><label for="guestCountry">가장 인상 깊었던 인사 문화</label></p>
+        <select id="guestCountry" style="width:100%">
+          <option>🇰🇷 Korea - Bow</option>
+          <option>🇺🇸 The USA - Shake hands</option>
+          <option>🇫🇷 France - La bise</option>
+          <option>🇳🇿 New Zealand - Hongi</option>
+          <option>🇹🇭 Thailand - Wai</option>
+        </select>
+
+        <p><label for="guestMessage">오늘의 학습 소감</label></p>
+        <textarea id="guestMessage" maxlength="300" required
+          placeholder="I like the wai. It shows respect."></textarea>
+
+        <p class="muted">
+          영어로 한 문장 이상 작성해 보세요.
+          실명, 연락처 등 개인정보는 입력하지 마세요.
+        </p>
+
+        <button class="primary" type="submit">💌 Leave a Message</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h3>📮 Travel Messages (${guests.length})</h3>
+      <p class="muted">방명록은 현재 사용 중인 브라우저에만 저장됩니다.</p>
+      ${guests.length===0?
+        "<p>첫 번째 여행 기록을 남겨 보세요!</p>":
+        guests.map(g=>`
+          <div class="guest-entry">
+            <div class="row between">
+              <strong>🌟 ${esc(g.name)}</strong>
+              <span class="muted">${esc(g.date)}</span>
+            </div>
+            <span class="tag">${esc(g.country)}</span>
+            <p style="white-space:pre-wrap">${esc(g.message)}</p>
+            <button class="neutral" data-id="${esc(g.id)}"
+              onclick="deleteGuest(this.dataset.id)">삭제</button>
+          </div>`).join("")}
+    </div>`;
+}
+
+function addGuest() {
+  const name=document.getElementById("guestName").value.trim();
+  const message=document.getElementById("guestMessage").value.trim();
+  const country=document.getElementById("guestCountry").value;
+
+  if(!name || !message){
+    alert("별명과 학습 소감을 입력해 주세요.");
+    return;
+  }
+
+  guests.unshift({
+    id:Date.now().toString()+"-"+Math.random().toString(36).slice(2,8),
+    name,
+    country,
+    message,
+    date:new Date().toLocaleDateString("ko-KR")
+  });
+
+  const saved=writeStorage(GUEST_KEY,guests);
+  renderGuestbook();
+
+  if(!saved){
+    alert("브라우저 저장 공간을 사용할 수 없어 이번 실행 중에만 기록이 유지됩니다.");
+  }
+}
+
+function deleteGuest(id) {
+  if(!confirm("이 방명록을 삭제할까요?")) return;
+  guests=guests.filter(g=>g.id!==id);
+  writeStorage(GUEST_KEY,guests);
+  renderGuestbook();
+}
+
+// ========================================
+// 15. Initialize
+// ========================================
+
+go("home");
+</script>
+</body>
+</html>

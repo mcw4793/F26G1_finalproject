@@ -102,35 +102,41 @@ Then, students become familiar with the vocabulary needed to understand greeting
 
 ### 4.2. Learning Focus 2: [Speaking]
 
-**Activity Title:** [Title]
+**Activity Title:** [Greeting Customs Role-play]
 
 **Learning Objective**
 
-[What will students learn through this activity?]
+[Students will be able to ask and answer questions about greeting customs in different countries and describe these customs using appropriate English expressions in everyday communication.]
 
 **Activity Description**
 
-[Briefly describe the activity and how it works.]
+[Students work in pairs and use country cards on the Lesson 3 website. Each card introduces a country's greeting expression and greeting custom. Students take turns asking and answering questions about the country using the key expressions. Through role-play, they learn about different cultural practices and practice using English in real-life situations.]
 
 **Teacher Activities**
 
-- [What will the teacher do?]
-- [How will the teacher guide or support learners?]
+- Introduces key speaking expressions and demonstrates a sample dialogue.
+- Organizes students into pairs and gives them time to practice.
+- Provides speaking prompts and dialogue examples to help students form sentences.
+- Models correct pronunciation and intonation.
+- Gives hints and feedback when students have difficulty expressing their ideas.
+- Encourages students to listen to their partners and respect cultural differences.
 
 **Learner Activities**
 
-- [What will the learners do?]
-- [How will they practice or demonstrate their learning?]
+- Explore country cards and learn about greeting expressions and customs in different countries.
+- Work in pairs to ask and answer questions about greeting customs.
+- Use expressions such as "How do you say hello in ~?" and "Where are you from?".
+- Present their dialogues to the class.
 
 **Digital Resources**
 
-- [Name or link of the app or digital resource]
-- [How does the resource support learning?]
+- [https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#listen1, https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#listen2 - Lesson 3 website's Listen & Speak 1,2 section]
+- [Speaking prompts and dialogue examples help students practice meaningful conversations.]
 
 **Assessment and Feedback**
 
-- Learners: [How will learners check their own learning?]
-- Teacher: [How will the teacher monitor and assess learning?]
+- Learners: [Check their own learning by reviewing whether they can ask and answer questions using the target expressions and describe at least one country's greeting custom.]
+- Teacher: [Monitors pair conversations, assesses students' use of key expressions, pronunciation, and understanding of cultural customs, and provides corrective feedback when necessary.]
 
 ## 5. Website Structure
 

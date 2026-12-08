@@ -53,17 +53,22 @@ Adjust the stages and time allocation as needed.]
 
 ## 4. Learning Activities
 
-### 4.1. Learning Focus 1: [Language Learning Area]
+### 4.1. Learning Focus 1: [Vocabulary]
 
-**Activity Title:** [Title]
+**Activity Title:** [Greeting Vocabulary Exploration]
 
 **Learning Objective**
 
-[What will students learn through this activity?]
+[Students will be able to understand and pronounce the key vocabulary items related to greetings and cultural practices.]
 
 **Activity Description**
 
-[Briefly describe the activity and how it works.]
+[Students use the Words section of the website to explore the vocabulary presented in the textbook.
+Students check the meanings and parts of speech of the vocabulary items.
+They click the speaker buttons to listen to the pronunciation of each word and its example sentence.
+They practice recalling the meanings by hiding the Korean translations.
+They check their understanding by trying to remember the meanings without looking at them.
+Then, students become familiar with the vocabulary needed to understand greeting customs around the world.]
 
 **Teacher Activities**
 

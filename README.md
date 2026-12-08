@@ -189,8 +189,8 @@ and developing digital learning resources.]
 ### Learning Materials and References
 
 - [Lesson 3, Hello Around the World]
-- [https://s25g01.streamlit.app/ - previous project1 for ideas about app design and classroom use.]
-- [https://g03final.streamlit.app/ - previous project2 for ideas about app design and classroom use.]
+- [https://s25g01.streamlit.app/ - previous project1 for ideas about app design and classroom use]
+- [https://g03final.streamlit.app/ - previous project2 for ideas about app design and classroom use]
 
 ### Digital Tools
 

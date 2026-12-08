@@ -72,37 +72,35 @@ Then, students become familiar with the vocabulary needed to understand greeting
 
 **Teacher Activities**
 
-- [Introduces the key vocabulary items related to greetings and cultural practices.
+- Introduces the key vocabulary items related to greetings and cultural practices.
 - Explains the meanings of the words and presents example sentences.
-- Plays audio recordings to demonstrate correct pronunciation.]
-- [Guides students in repeating the words after listening to the audio.
+- Plays audio recordings to demonstrate correct pronunciation.
+- Guides students in repeating the words after listening to the audio.
 - Uses Korean translations and example sentences to help students understand word meanings in context.
 - Provides hints and additional explanations when students have difficulty remembering the vocabulary.
-- Encourages students to recall word meanings without looking at the Korean translations.]
+- Encourages students to recall word meanings without looking at the Korean translations.
 
 **Learner Activities**
 
-- [Learn the key vocabulary items related to greetings and cultural practices.
+- Learn the key vocabulary items related to greetings and cultural practices.
 - Listen to the audio recordings and repeat the words to practice pronunciation.
-- Read example sentences to understand how the words are used in context.]
-- [Practice recalling the meanings of the words without looking at the Korean translations.
+- Read example sentences to understand how the words are used in context.
+- Practice recalling the meanings of the words without looking at the Korean translations.
 - Use the example sentences to check their understanding of vocabulary in context.
-- Complete a short vocabulary review activity.]
+- Complete a short vocabulary review activity.
 
 **Digital Resources**
 
-- [Name or link of the app or digital resource- - Lesson 3 website – Vocabulary section
-- Audio pronunciation recordings and example sentences]
-- [How does the resource support learning? - - Provides all 14 key vocabulary items with Korean meanings and example sentences.
-- Allows students to listen to accurate pronunciation and practice independently.
-- The hide/show translation feature encourages active recall and helps students check their vocabulary knowledge. ]
+- [https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#words - Lesson 3 website's Words section]
+- [Provides key vocabulary items with Korean meanings and example sentences. Allows students to listen to accurate pronunciation and practice independently.
+  The hide/show translation feature encourages active recall and helps students check their vocabulary knowledge.]
 
 **Assessment and Feedback**
 
-- Learners: [How will learners check their own learning?]
-- Teacher: [How will the teacher monitor and assess learning?]
+- Learners: [Check their understanding by recalling the meanings of the 14 vocabulary items without looking at the Korean translations, reviewing example sentences, and completing a short vocabulary quiz.]
+- Teacher: [Monitor students’ participation and pronunciation during vocabulary practice, check their understanding of word meanings, and provide additional explanations or feedback when needed.]
 
-### 4.2. Learning Focus 2: [Language Learning Area]
+### 4.2. Learning Focus 2: [Speaking]
 
 **Activity Title:** [Title]
 

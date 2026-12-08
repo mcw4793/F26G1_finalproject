@@ -19,26 +19,24 @@
 | Group | Group [1] |
 | Members | [고나연(발표자2), 문채원(리드미), 옥예서(발표자1), 탁서영(코딩)] |
 | Selected textbook lesson | Lesson [3] |
-| Lesson topic | [Topic] |
+| Lesson topic | [Hello Around the World] |
 | Target learners | [K7] |
 | Lesson duration | [45 minutes] |
-| Learning Focus 1 | [Language learning area] |
-| Learning Focus 2 | [Language learning area] |
+| Learning Focus 1 | [Vocabulary] |
+| Learning Focus 2 | [Speaking] |
 | Streamlit website | [Website link] |
 | Video tour | [Video link] |
 
 ## 2. Lesson Overview
 
-[Briefly introduce the lesson topic, target learners,
-and the overall purpose of your lesson.]
+[This lesson is based on Lesson 3, Hello Around the World. It is designed for first-year middle school students in Korea. Through learning vocabulary and practicing speaking, students explore greeting customs in different countries, understand cultural diversity, and learn to apply their knowledge in real-life communication.]
 
 ### Learning Objectives
 
 By the end of the lesson, students will be able to:
 
-- [Learning objective related to Focus 1]
-- [Learning objective related to Focus 2]
-- [Additional learning objective, if needed]
+- [Students will be able to understand and use the key vocabulary items related to greetings and cultural practices in context.]
+- [Students will be able to ask and answer questions about greeting customs in different countries and describe them using appropriate English expressions in real-life situations.]
 
 ## 3. Lesson Plan
 

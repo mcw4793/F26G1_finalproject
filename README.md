@@ -1,6 +1,6 @@
 # F26G1_finalproject
 
-# 🎓 Final Project: [Project Title]
+# 🎓 Final Project: [Hello Around the World!]
 
 > **Template Instructions**
 >

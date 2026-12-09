@@ -192,8 +192,13 @@ Consider the following questions:
 
 ## 8. Group Reflection
 
-[Reflect on your experience of designing a lesson
-and developing digital learning resources.]
+[Through this project, our group learned how to design English learning activities that match students' language levels and learning needs. We realized that even simple activities need to be carefully planned so that students can understand the instructions and participate without difficulty. We also learned how to use digital tools to create various types of learning activities, such as vocabulary tests, dialogue practice, and grammar quizzes. This experience helped us better understand how to create learning materials that students can use actively and independently.
+
+During the project, one of the main challenges was implementing the login system, making the website easy for students to access, and developing a separate page for teachers. We wanted students to be able to join the website simply by entering their student ID or password without needing to create or have a Supabase account. However, setting up this system and connecting it to the website required careful planning and technical adjustments. We also found it challenging to create a teacher page with functions that would help teachers manage and monitor students' learning activities. 이 부분 다시 작성
+
+Before using this lesson in an actual classroom, we would like to improve the website by testing all its functions and checking whether the activities can be completed within the 45-minute lesson. We would also like to collect feedback from students and make adjustments based on their English proficiency and learning needs. For example, we could provide additional hints or examples for students who find the activities difficult and offer more challenging tasks for students who finish early. Through these improvements, we hope to make the lesson more effective and suitable for different learners.
+
+Overall, this project helped us understand how to combine English teaching methods with digital resources. It also gave us valuable experience in thinking from the students' perspective and designing learning activities that encourage active participation.]
 
 - What did your group learn from this project?
 - What challenges did you encounter, and how did you address them?

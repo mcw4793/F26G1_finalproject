@@ -203,9 +203,11 @@ First, vocabulary knowledge provides the foundation for speaking. Students need 
 
 Second, Vocabulary and Speaking are closely connected because vocabulary learning helps students understand and use expressions in actual communication. Rather than simply memorizing words, students practice using expressions such as "Nice to meet you," "Where are you from?" and "How do you say hello in _____?" through dialogue activities. In this way, students can apply the vocabulary they have learned to meaningful speaking situations.
 
-We chose vocabulary quizzes and dialogue practice because they allow students to learn new words and immediately use them in communication. The meaning and spelling tests help students review and check their vocabulary knowledge, while dialogue activities give them opportunities to practice speaking in realistic situations. The reading activities also provide cultural background knowledge, helping students understand that greeting customs differ across countries.
+We chose vocabulary activities because they provide the foundation for English communication. On the Vocabulary page, students can learn 14 key words related to greetings and different cultures by checking their meanings, reading example sentences, and listening to pronunciation audio. To reinforce vocabulary learning, we included two types of tests: Meaning Test and Spelling Test. The Meaning Test helps students check their understanding of word meanings, while the Spelling Test allows them to practice spelling by listening to the pronunciation. Through these activities, students can remember new words more effectively and prepare for next activities.
 
-In addition, we included a Grammar page to help students understand and practice the grammatical structures used in the lesson. It covers the third-person singular present tense and imperative sentences, with separate quizzes for each grammar point. Students can review the explanations and apply what they have learned by answering quiz questions. This allows them to check their understanding immediately and reinforce their grammatical knowledge through interactive practice.
+In addition, we included Reading activities to help students develop their understanding of different greeting customs around the world. Through reading passages about greeting traditions in different countries, students can gain cultural background knowledge and learn how people greet one another in different situations. After reading, students complete a Reading Quiz to check their comprehension and understanding of the cultural information. This helps them connect what they read with the expressions they use in speaking activities.
+
+We also included a Grammar page to help students understand and practice the grammatical structures used in the lesson. It covers the third-person singular present tense and imperative sentences, with separate quizzes for each grammar point. They can also practice using these grammatical structures in short conversations using grammar expressions. Students can review the explanations and apply what they have learned by answering grammar quiz. This allows them to check their understanding immediately and reinforce their grammatical knowledge through interactive practice. 
 
 Digital resources enhance students' learning by providing pronunciation audio, interactive practice, and easy access to different learning materials. Students can listen to the correct pronunciation repeatedly and practice English at their own pace. They can also receive immediate feedback through quizzes and review the learning materials whenever they need to. These features make learning more convenient and provide students with opportunities for independent practice.
 
@@ -223,7 +225,7 @@ Consider the following questions:
 
 Through this project, our group learned how to design English learning activities that match students' language levels and learning needs. We realized that even simple activities need to be carefully planned so that students can understand the instructions and participate without difficulty. We also learned how to use digital tools to create various types of learning activities, such as vocabulary tests, dialogue practice, and grammar quizzes. This experience helped us better understand how to create learning materials that students can use actively and independently.
 
-During the project, one of the main challenges was implementing the login system, making the website easy for students to access, and developing a separate page for teachers. We wanted students to be able to join the website simply by entering their student ID or password without needing to create or have a Supabase account. However, setting up this system and connecting it to the website required careful planning and technical adjustments. We also found it challenging to create a teacher page with functions that would help teachers manage and monitor students' learning activities. 이 부분 다시 작성
+During the project, one of the main challenges was implementing the login system and teacher page. So, to address them, we used Supabase to store student information and learning progress, allowing students to log in with their student ID and password without creating separate Supabase accounts. We also connected the teacher page to the database so teachers could check and manage students’ learning progress. Setting up these features and connecting them to the website required several technical adjustments.
 
 Before using this lesson in an actual classroom, we would like to improve the website by testing all its functions and checking whether the activities can be completed within the 45-minute lesson. We would also like to collect feedback from students and make adjustments based on their English proficiency and learning needs. For example, we could provide additional hints or examples for students who find the activities difficult and offer more challenging tasks for students who finish early. Through these improvements, we hope to make the lesson more effective and suitable for different learners.
 
@@ -257,10 +259,10 @@ Overall, this project helped us understand how to combine English teaching metho
   옥예서 : https://chatgpt.com/share/6b193327-7c34-83ec-956c-adc097a2ba7d?ogimg=plain
   탁서영 : https://chatgpt.com/share/6b18d20b-64d4-83ee-89de-e91ddfb98529?ogimg=plain
 - Conversation log PDF(s):
-  고나연 :
+  고나연 : file:///C:/Users/mcw47/OneDrive/%EB%AC%B8%EC%84%9C/%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1%20%EB%B0%9B%EC%9D%80%20%ED%8C%8C%EC%9D%BC/%EB%94%94%EC%A7%80%ED%84%B8%EB%A6%AC%ED%84%B0%EB%9F%AC%EC%8B%9C%20pdf.pdf
   문채원 : file:///C:/Users/mcw47/Downloads/Conversation_Log_G1_English_Learning_App.pdf
-  옥예서 :
-  탁서영 :
+  옥예서 : file:///C:/Users/mcw47/OneDrive/%EB%AC%B8%EC%84%9C/%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1%20%EB%B0%9B%EC%9D%80%20%ED%8C%8C%EC%9D%BC/%ED%95%99%EC%8A%B5%EB%AA%A9%ED%91%9C%20%EC%9E%91%EC%84%B1.PDF
+  탁서영 : file:///C:/Users/mcw47/OneDrive/%EB%AC%B8%EC%84%9C/%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1%20%EB%B0%9B%EC%9D%80%20%ED%8C%8C%EC%9D%BC/gpt%EB%8C%80%ED%99%94%20pdf.pdf
 
 ## 10. Final Project Checklist
 
@@ -274,12 +276,12 @@ Overall, this project helped us understand how to combine English teaching metho
 - [✓] Tested all learning activities and functions
 - [✓] Checked classroom usability
 - [✓] Deployed the app to Streamlit Cloud
-- [ ] Created a 3–5 minute video tour in English
-- [ ] Added the video link to the website
+- [✓] Created a 3–5 minute video tour in English
+- [✓] Added the video link to the website
 - [✓] Prepared two representative activity demonstrations
 - [✓] Prepared the group presentation
 - [✓] Prepared AI conversation share links and PDFs for submission
-- [ ] Submit Final project link and files online
+- [✓] Submit Final project link and files online
 
 ---
 

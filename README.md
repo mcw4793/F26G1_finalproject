@@ -130,7 +130,7 @@ Students work in pairs and use country cards on the Lesson 3 website. Each card 
 
 **Learner Activities**
 
-- Explore country cards and learn about greeting expressions and customs in different countries.
+- Select a scene, read the dialogue about a country, and and learn about greeting expressions and customs in different countries.
 - Work in pairs to ask and answer questions about greeting customs.
 - Use expressions such as "How do you say hello in ~?" and "Where are you from?".
 - Present their dialogues to the class.
@@ -140,6 +140,9 @@ Students work in pairs and use country cards on the Lesson 3 website. Each card 
 - https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#listen1, https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#listen2 - Lesson 3 website's Listen & Speak 1,2 section
 - Speaking prompts and dialogue examples help students practice meaningful conversations.
 
+- https://g1-final.streamlit.app/reading
+- It provides audio recordings for the entire text and individual scenes, allowing students to listen to the dialogues while following the text. This helps students become familiar with natural pronunciation, intonation, and speaking patterns. These digital resources support students in developing speaking confidence and using English expressions in meaningful cultural contexts.
+  
 **Assessment and Feedback**
 
 - Learners: Check their own learning by reviewing whether they can ask and answer questions using the target expressions and describe at least one country's greeting custom.

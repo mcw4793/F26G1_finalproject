@@ -48,7 +48,7 @@ Adjust the stages and time allocation as needed.]
 | Introduction | 5 min |Activates prior knowledge and introduces greeting customs.|Share experiences and guess countries.|Lesson 3 website, greeting audio clips|
 | Learning Activity 1 | 15 min |Introduces vocabulary items and guides pronunciation practice.|Repeat words, read examples, and review meanings.|audio pronunciation, example sentences|
 | Learning Activity 2 | 20 min |Models key expressions and guides pair role-play.|Practice dialogues using country cards.|key expressions, speaking prompts, vocabulary list|
-| Review and Assessment | 5 min |Guide students through the reading quiz and Grammar Quick Check.|Solve questions about greeting customs and related grammar.|multiple-choice quiz|
+| Review and Assessment | 5 min |Guides students through diverse quizzes on the meaning and spelling, reading and third-person singular and imperative sentences.|Improve their English skills by completing interactive quizzes and reviewing what they have learned.|Meaning and Spelling quiz, Reading quiz, third-person singular and imperative quiz|
 | **Total** | **45 min** | | | |
 
 ## 4. Learning Activities
@@ -68,6 +68,7 @@ Students check the meanings and parts of speech of the vocabulary items.
 They click the speaker buttons to listen to the pronunciation of each word and its example sentence.
 They practice recalling the meanings by hiding the Korean translations.
 They check their understanding by trying to remember the meanings without looking at them.
+After reviewing the vocabulary, students take a Meaning Test and a Spelling Test to check how well they understand and remember the 14 vocabulary items.
 Then, students become familiar with the vocabulary needed to understand greeting customs around the world.
 
 **Teacher Activities**
@@ -77,8 +78,9 @@ Then, students become familiar with the vocabulary needed to understand greeting
 - Plays audio recordings to demonstrate correct pronunciation.
 - Guides students in repeating the words after listening to the audio.
 - Uses Korean translations and example sentences to help students understand word meanings in context.
-- Provides hints and additional explanations when students have difficulty remembering the vocabulary.
 - Encourages students to recall word meanings without looking at the Korean translations.
+- Guides students through the Meaning Test and Spelling Test to check their vocabulary knowledge.
+- Provides additional explanations for words that students find difficult.
 
 **Learner Activities**
 
@@ -87,7 +89,9 @@ Then, students become familiar with the vocabulary needed to understand greeting
 - Read example sentences to understand how the words are used in context.
 - Practice recalling the meanings of the words without looking at the Korean translations.
 - Use the example sentences to check their understanding of vocabulary in context.
-- Complete a short vocabulary review activity.
+- Complete the Meaning Test to check their understanding of word meanings.
+- Complete the Spelling Test to practice and check the correct spelling of the vocabulary items.
+- Review incorrect answers and practice difficult words again.
 
 **Digital Resources**
 
@@ -95,10 +99,13 @@ Then, students become familiar with the vocabulary needed to understand greeting
 - Provides key vocabulary items with Korean meanings and example sentences. Allows students to listen to accurate pronunciation and practice independently.
   The hide/show translation feature encourages active recall and helps students check their vocabulary knowledge.
 
+- https://g1-final.streamlit.app/vocabulary
+- The Meaning Test and Spelling Test allow students to check their understanding of word meanings and spelling through interactive practice.
+  
 **Assessment and Feedback**
 
-- Learners: Check their understanding by recalling the meanings of the 14 vocabulary items without looking at the Korean translations, reviewing example sentences, and completing a short vocabulary quiz.
-- Teacher: Monitor students’ participation and pronunciation during vocabulary practice, check their understanding of word meanings, and provide additional explanations or feedback when needed.
+- Learners: Check their understanding by recalling the meanings of the 14 vocabulary items without looking at the Korean translations, reviewing example sentences, and completing the Meaning Test and Spelling Test.
+- Teacher: Monitor students’ participation and pronunciation during vocabulary practice, check their performance on the meaning and spelling tests and provide additional explanations or feedback when needed.
 
 ### 4.2. Learning Focus 2: Speaking
 

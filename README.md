@@ -66,7 +66,6 @@ Students will be able to understand and pronounce the key vocabulary items relat
 Students use the Words section of the website to explore the vocabulary presented in the textbook.
 Students check the meanings and parts of speech of the vocabulary items.
 They click the speaker buttons to listen to the pronunciation of each word and its example sentence.
-They practice recalling the meanings by hiding the Korean translations.
 They check their understanding by trying to remember the meanings without looking at them.
 After reviewing the vocabulary, students take a Meaning Test and a Spelling Test to check how well they understand and remember the 14 vocabulary items.
 Then, students become familiar with the vocabulary needed to understand greeting customs around the world.
@@ -87,8 +86,7 @@ Then, students become familiar with the vocabulary needed to understand greeting
 - Learn the key vocabulary items related to greetings and cultural practices.
 - Listen to the audio recordings and repeat the words to practice pronunciation.
 - Read example sentences to understand how the words are used in context.
-- Practice recalling the meanings of the words without looking at the Korean translations.
-- Use the example sentences to check their understanding of vocabulary in context.
+- Practice recalling the meanings of the words.
 - Complete the Meaning Test to check their understanding of word meanings.
 - Complete the Spelling Test to practice and check the correct spelling of the vocabulary items.
 - Review incorrect answers and practice difficult words again.
@@ -97,14 +95,14 @@ Then, students become familiar with the vocabulary needed to understand greeting
 
 - https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#words - Lesson 3 website's Words section
 - Provides key vocabulary items with Korean meanings and example sentences. Allows students to listen to accurate pronunciation and practice independently.
-  The hide/show translation feature encourages active recall and helps students check their vocabulary knowledge.
+- The hide/show translation feature encourages active recall and helps students check their vocabulary knowledge.
 
 - https://g1-final.streamlit.app/vocabulary
 - The Meaning Test and Spelling Test allow students to check their understanding of word meanings and spelling through interactive practice.
   
 **Assessment and Feedback**
 
-- Learners: Check their understanding by recalling the meanings of the 14 vocabulary items without looking at the Korean translations, reviewing example sentences, and completing the Meaning Test and Spelling Test.
+- Learners: Check their understanding by recalling the meanings of the 14 vocabulary items, reviewing example sentences, and completing the Meaning Test and Spelling Test.
 - Teacher: Monitor students’ participation and pronunciation during vocabulary practice, check their performance on the meaning and spelling tests and provide additional explanations or feedback when needed.
 
 ### 4.2. Learning Focus 2: Speaking
@@ -117,7 +115,13 @@ Students will be able to ask and answer questions about greeting customs in diff
 
 **Activity Description**
 
-Students work in pairs and use country cards on the Lesson 3 website. Each card introduces a country's greeting expression and greeting custom. Students take turns asking and answering questions about the country using the key expressions. Through role-play, they learn about different cultural practices and practice using English in real-life situations.
+Students use the Reading, and Grammar sections to develop their speaking skills.
+Students select different scenes on the Reading section and read the dialogues about greeting customs in each country. 
+They listen to the audio recordings while following the text and practice reading the dialogues aloud. 
+Then, they work in pairs and take turns asking and answering questions using the key expressions.
+They also complete the Reading Quiz to check their understanding of the reading passages and different greeting customs.
+
+Finally, students visit the Grammar section to review the third-person singular present tense and imperative sentences, which are used in the lesson. They complete the grammar quizzes to check their understanding and practice using these structures accurately. Through these activities, students improve their ability to understand and use English expressions in conversations.
 
 **Teacher Activities**
 

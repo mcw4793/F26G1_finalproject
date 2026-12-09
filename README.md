@@ -24,7 +24,7 @@
 | Lesson duration | 45 minutes |
 | Learning Focus 1 | Vocabulary |
 | Learning Focus 2 | Speaking |
-| Streamlit website | [Website link] |
+| Streamlit website | https://g1-final.streamlit.app/ |
 | Video tour | https://youtu.be/F0SyoU7I_JE?si=KHAPJNDDJpip4IhI |
 
 ## 2. Lesson Overview

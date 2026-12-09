@@ -25,7 +25,7 @@
 | Learning Focus 1 | Vocabulary |
 | Learning Focus 2 | Speaking |
 | Streamlit website | [Website link] |
-| Video tour | [Video link] |
+| Video tour | https://youtu.be/F0SyoU7I_JE?si=KHAPJNDDJpip4IhI |
 
 ## 2. Lesson Overview
 
@@ -121,26 +121,34 @@ They listen to the audio recordings while following the text and practice readin
 Then, they work in pairs and take turns asking and answering questions using the key expressions.
 They also complete the Reading Quiz to check their understanding of the reading passages and different greeting customs.
 Furthermore, they also review the grammar points, including the third-person singular present tense and imperative sentences. 
-After completing the grammar quizzes, students use these grammar structures to describe greeting customs and give instructions about how to greet people in different countries. 
-They practice their sentences with a partner by using grammar expressions in short conversations.
-
-Through these activities, students learn to apply grammatical structures in meaningful communication and develop their speaking confidence.Finally, students visit the Grammar section to review the third-person singular present tense and imperative sentences, which are used in the lesson. They complete the grammar quizzes to check their understanding and practice using these structures accurately. Through these activities, students improve their ability to understand and use English expressions in conversations.
+They work with a partner, taking turns asking and answering questions and using the grammar expressions in their own sentences.
+After the conversation practice, students complete the Grammar Quiz on the website to check their understanding of the target grammar structures and how to use them correctly.
 
 **Teacher Activities**
 
 - Introduces key speaking expressions and demonstrates a sample dialogue.
+- Models correct pronunciation and intonation.
 - Organizes students into pairs and gives them time to practice.
 - Provides speaking prompts and dialogue examples to help students form sentences.
-- Models correct pronunciation and intonation.
+- Guides students in selecting scenes and practicing the dialogues on the Reading page.
+- Guides students through the Reading Quiz to check their understanding of greeting customs.
+- Briefly explains the third-person singular present tense and imperative sentences.
+- Guides students to do pair-work by making sentences with grammar expressions.
+- Provides the grammar quizzes and provides explanations for incorrect answers.
 - Gives hints and feedback when students have difficulty expressing their ideas.
-- Encourages students to listen to their partners and respect cultural differences.
 
 **Learner Activities**
 
 - Select a scene, read the dialogue about a country, and and learn about greeting expressions and customs in different countries.
+- Listen to the audio recordings and practice reading the dialogues aloud with appropriate pronunciation and intonation.
 - Work in pairs to ask and answer questions about greeting customs.
 - Use expressions such as "How do you say hello in ~?" and "Where are you from?".
 - Present their dialogues to the class.
+- Complete the Reading Quiz to check their understanding of different greeting customs.
+- Next, review the third-person singular present tense and imperative sentences on the Grammar page.
+- Participate in pair activities where you speak using grammatical expressions.
+- Present their dialogues to the class.
+- Complete the grammar quizzes and review incorrect answers.
 
 **Digital Resources**
 
@@ -149,11 +157,14 @@ Through these activities, students learn to apply grammatical structures in mean
 
 - https://g1-final.streamlit.app/reading
 - It provides audio recordings for the entire text and individual scenes, allowing students to listen to the dialogues while following the text. This helps students become familiar with natural pronunciation, intonation, and speaking patterns. These digital resources support students in developing speaking confidence and using English expressions in meaningful cultural contexts.
+
+- https://g1-final.streamlit.app/grammar
+- Students can review the target grammar structures and practice using them through grammar quizzes. Then, they can apply grammar expressions correctly when talking about greeting customs in different countries.
   
 **Assessment and Feedback**
 
-- Learners: Check their own learning by reviewing whether they can ask and answer questions using the target expressions and describe at least one country's greeting custom.
-- Teacher: Monitors pair conversations, assesses students' use of key expressions, pronunciation, and understanding of cultural customs, and provides corrective feedback when necessary.
+- Learners: Check their own learning by reviewing whether they can ask and answer questions using the target expressions and describe at least one country's greeting custom. They can do that by utilizing reading and grammar quizzes.
+- Teacher: Monitors pair conversations and dialogue practice, assesses students' use of key expressions, pronunciation, checks quiz resuls and provides corrective feedback when necessary.
 
 ## 5. Website Structure
 
@@ -163,8 +174,8 @@ Add or remove pages as needed.]
 
 | Page | Main Content and Function |
 |---|---|
-| Login | Lesson introduction and navigation |
-| Home | Lesson introduction and navigation |
+| Login | Allows students to log in and access the learning website. |
+| Home | Introduces the lesson topic and provides navigation to each learning activity. |
 | Instruction | Provides step-by-step instructions on how to use the website and participate in each learning activity. It guides students through the website's features and explains how to complete the activities. |
 | Vocabulary | Introduces 14 key vocabulary words with their meanings and pronunciation audio. Students can learn and review important words related to greetings and cultures. The page also allows students to take meaning and spelling tests to check their understanding and memorization of the vocabulary. |
 | Reading | Presents six reading scenes about greeting customs in different countries. Students can learn how people greet each other around the world. |
@@ -174,10 +185,10 @@ Add or remove pages as needed.]
 
 ## 6. Video Tour
 
-- **Video title:** [Title]
-- **Duration:** [3–5 minutes]
+- **Video title:** Website Tutorial : Hello Around the World
+- **Duration:** 6:13
 - **Language:** English
-- **Video link:** [Insert link]
+- **Video link:** https://youtu.be/F0SyoU7I_JE?si=KHAPJNDDJpip4IhI
 
 [Briefly describe what visitors can learn from your
 guided tour of the website.]
@@ -240,8 +251,16 @@ Overall, this project helped us understand how to combine English teaching metho
 ### Generative AI
 
 - AI tools used: Chat GPT
-- Conversation share link(s): 고나연 : https://share.gemini.google/soT4Hm1RmkJU, 문채원 : https://chatgpt.com/share/6b193beb-0400-83e8-a852-ba15974ff0d4, 옥예서 : https://chatgpt.com/share/6b193327-7c34-83ec-956c-adc097a2ba7d?ogimg=plain, 탁서영 : https://chatgpt.com/share/6b18d20b-64d4-83ee-89de-e91ddfb98529?ogimg=plain
-- Conversation log PDF(s): file:///C:/Users/mcw47/Downloads/Conversation_Log_G1_English_Learning_App.pdf
+- Conversation share link(s):
+  고나연 : https://share.gemini.google/soT4Hm1RmkJU
+  문채원 : https://chatgpt.com/share/6b193beb-0400-83e8-a852-ba15974ff0d4
+  옥예서 : https://chatgpt.com/share/6b193327-7c34-83ec-956c-adc097a2ba7d?ogimg=plain
+  탁서영 : https://chatgpt.com/share/6b18d20b-64d4-83ee-89de-e91ddfb98529?ogimg=plain
+- Conversation log PDF(s):
+  고나연 :
+  문채원 : file:///C:/Users/mcw47/Downloads/Conversation_Log_G1_English_Learning_App.pdf
+  옥예서 :
+  탁서영 :
 
 ## 10. Final Project Checklist
 
@@ -249,21 +268,21 @@ Overall, this project helped us understand how to combine English teaching metho
 - [✓] Identified two complementary learning focuses
 - [✓] Defined clear learning objectives
 - [✓] Developed a lesson plan
-- [ ] Built a multipage Streamlit app
-- [ ] Integrated digital learning activities
-- [ ] Tested page navigation and external links
-- [ ] Tested all learning activities and functions
-- [ ] Checked classroom usability
-- [ ] Deployed the app to Streamlit Cloud
+- [✓] Built a multipage Streamlit app
+- [✓] Integrated digital learning activities
+- [✓] Tested page navigation and external links
+- [✓] Tested all learning activities and functions
+- [✓] Checked classroom usability
+- [✓] Deployed the app to Streamlit Cloud
 - [ ] Created a 3–5 minute video tour in English
 - [ ] Added the video link to the website
-- [ ] Prepared two representative activity demonstrations
-- [ ] Prepared the group presentation
-- [ ] Prepared AI conversation share links and PDFs for submission
+- [✓] Prepared two representative activity demonstrations
+- [✓] Prepared the group presentation
+- [✓] Prepared AI conversation share links and PDFs for submission
 - [ ] Submit Final project link and files online
 
 ---
 
-*Designed by Group [1]*
+*Designed by Group 1*
 
 *Digital Literacy and English Education | Fall 2026*

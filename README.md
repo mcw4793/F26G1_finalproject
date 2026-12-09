@@ -120,8 +120,11 @@ Students select different scenes on the Reading section and read the dialogues a
 They listen to the audio recordings while following the text and practice reading the dialogues aloud. 
 Then, they work in pairs and take turns asking and answering questions using the key expressions.
 They also complete the Reading Quiz to check their understanding of the reading passages and different greeting customs.
+Furthermore, they also review the grammar points, including the third-person singular present tense and imperative sentences. 
+After completing the grammar quizzes, students use these grammar structures to describe greeting customs and give instructions about how to greet people in different countries. 
+They practice their sentences with a partner by using grammar expressions in short conversations.
 
-Finally, students visit the Grammar section to review the third-person singular present tense and imperative sentences, which are used in the lesson. They complete the grammar quizzes to check their understanding and practice using these structures accurately. Through these activities, students improve their ability to understand and use English expressions in conversations.
+Through these activities, students learn to apply grammatical structures in meaningful communication and develop their speaking confidence.Finally, students visit the Grammar section to review the third-person singular present tense and imperative sentences, which are used in the lesson. They complete the grammar quizzes to check their understanding and practice using these structures accurately. Through these activities, students improve their ability to understand and use English expressions in conversations.
 
 **Teacher Activities**
 

@@ -1,6 +1,6 @@
 # F26G1_finalproject
 
-# 🎓 Final Project: [Hello Around the World!]
+# 🎓 Final Project: Hello Around the World!
 
 > **Template Instructions**
 >
@@ -16,27 +16,27 @@
 
 | Item | Description |
 |---|---|
-| Group | Group [1] |
-| Members | [고나연(발표자2), 문채원(리드미), 옥예서(발표자1), 탁서영(코딩)] |
-| Selected textbook lesson | Lesson [3] |
-| Lesson topic | [Hello Around the World] |
-| Target learners | [K7] |
-| Lesson duration | [45 minutes] |
-| Learning Focus 1 | [Vocabulary] |
-| Learning Focus 2 | [Speaking] |
+| Group | Group 1 |
+| Members | 고나연(발표자2), 문채원(리드미), 옥예서(발표자1), 탁서영(코딩) |
+| Selected textbook lesson | Lesson 3 |
+| Lesson topic | Hello Around the World |
+| Target learners | K7 |
+| Lesson duration | 45 minutes |
+| Learning Focus 1 | Vocabulary |
+| Learning Focus 2 | Speaking |
 | Streamlit website | [Website link] |
 | Video tour | [Video link] |
 
 ## 2. Lesson Overview
 
-[This lesson is based on Lesson 3, Hello Around the World. It is designed for first-year middle school students in Korea. Through learning vocabulary and practicing speaking, students explore greeting customs in different countries, understand cultural diversity, and learn to apply their knowledge in real-life communication.]
+This lesson is based on Lesson 3, Hello Around the World. It is designed for first-year middle school students in Korea. Through learning vocabulary and practicing speaking, students explore greeting customs in different countries, understand cultural diversity, and learn to apply their knowledge in real-life communication.
 
 ### Learning Objectives
 
 By the end of the lesson, students will be able to:
 
-- [Students will be able to understand and use the key vocabulary items related to greetings and cultural practices in context.]
-- [Students will be able to ask and answer questions about greeting customs in different countries and describe them using appropriate English expressions in real-life situations.]
+- Students will be able to understand and use the key vocabulary items related to greetings and cultural practices in context.
+- Students will be able to ask and answer questions about greeting customs in different countries and describe them using appropriate English expressions in real-life situations.
 
 ## 3. Lesson Plan
 
@@ -45,30 +45,30 @@ Adjust the stages and time allocation as needed.]
 
 | Stage | Time | Teacher Activities | Learner Activities | Digital Resources |
 |---|---:|---|---|---|
-| Introduction | [5] min |Activates prior knowledge and introduces greeting customs.|Share experiences and guess countries.|Lesson 3 website, greeting audio clips|
-| Learning Activity 1 | [15] min |Introduces vocabulary items and guides pronunciation practice.|Repeat words, read examples, and review meanings.|audio pronunciation, example sentences|
-| Learning Activity 2 | [20] min |Models key expressions and guides pair role-play.|Practice dialogues using country cards.|key expressions, speaking prompts, vocabulary list|
-| Review and Assessment | [5] min |Guide students through the reading quiz and Grammar Quick Check.|Solve questions about greeting customs and related grammar.|multiple-choice quiz|
-| **Total** | **[45] min** | | | |
+| Introduction | 5 min |Activates prior knowledge and introduces greeting customs.|Share experiences and guess countries.|Lesson 3 website, greeting audio clips|
+| Learning Activity 1 | 15 min |Introduces vocabulary items and guides pronunciation practice.|Repeat words, read examples, and review meanings.|audio pronunciation, example sentences|
+| Learning Activity 2 | 20 min |Models key expressions and guides pair role-play.|Practice dialogues using country cards.|key expressions, speaking prompts, vocabulary list|
+| Review and Assessment | 5 min |Guide students through the reading quiz and Grammar Quick Check.|Solve questions about greeting customs and related grammar.|multiple-choice quiz|
+| **Total** | **45 min** | | | |
 
 ## 4. Learning Activities
 
-### 4.1. Learning Focus 1: [Vocabulary]
+### 4.1. Learning Focus 1: Vocabulary
 
-**Activity Title:** [Greeting Vocabulary Exploration]
+**Activity Title:** Greeting Vocabulary Exploration
 
 **Learning Objective**
 
-[Students will be able to understand and pronounce the key vocabulary items related to greetings and cultural practices.]
+Students will be able to understand and pronounce the key vocabulary items related to greetings and cultural practices.
 
 **Activity Description**
 
-[Students use the Words section of the website to explore the vocabulary presented in the textbook.
+Students use the Words section of the website to explore the vocabulary presented in the textbook.
 Students check the meanings and parts of speech of the vocabulary items.
 They click the speaker buttons to listen to the pronunciation of each word and its example sentence.
 They practice recalling the meanings by hiding the Korean translations.
 They check their understanding by trying to remember the meanings without looking at them.
-Then, students become familiar with the vocabulary needed to understand greeting customs around the world.]
+Then, students become familiar with the vocabulary needed to understand greeting customs around the world.
 
 **Teacher Activities**
 
@@ -91,26 +91,26 @@ Then, students become familiar with the vocabulary needed to understand greeting
 
 **Digital Resources**
 
-- [https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#words - Lesson 3 website's Words section]
-- [Provides key vocabulary items with Korean meanings and example sentences. Allows students to listen to accurate pronunciation and practice independently.
-  The hide/show translation feature encourages active recall and helps students check their vocabulary knowledge.]
+- https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#words - Lesson 3 website's Words section
+- Provides key vocabulary items with Korean meanings and example sentences. Allows students to listen to accurate pronunciation and practice independently.
+  The hide/show translation feature encourages active recall and helps students check their vocabulary knowledge.
 
 **Assessment and Feedback**
 
-- Learners: [Check their understanding by recalling the meanings of the 14 vocabulary items without looking at the Korean translations, reviewing example sentences, and completing a short vocabulary quiz.]
-- Teacher: [Monitor students’ participation and pronunciation during vocabulary practice, check their understanding of word meanings, and provide additional explanations or feedback when needed.]
+- Learners: Check their understanding by recalling the meanings of the 14 vocabulary items without looking at the Korean translations, reviewing example sentences, and completing a short vocabulary quiz.
+- Teacher: Monitor students’ participation and pronunciation during vocabulary practice, check their understanding of word meanings, and provide additional explanations or feedback when needed.
 
-### 4.2. Learning Focus 2: [Speaking]
+### 4.2. Learning Focus 2: Speaking
 
-**Activity Title:** [Greeting Customs Role-play]
+**Activity Title:** Greeting Customs Role-play
 
 **Learning Objective**
 
-[Students will be able to ask and answer questions about greeting customs in different countries and describe these customs using appropriate English expressions in everyday communication.]
+Students will be able to ask and answer questions about greeting customs in different countries and describe these customs using appropriate English expressions in everyday communication.
 
 **Activity Description**
 
-[Students work in pairs and use country cards on the Lesson 3 website. Each card introduces a country's greeting expression and greeting custom. Students take turns asking and answering questions about the country using the key expressions. Through role-play, they learn about different cultural practices and practice using English in real-life situations.]
+Students work in pairs and use country cards on the Lesson 3 website. Each card introduces a country's greeting expression and greeting custom. Students take turns asking and answering questions about the country using the key expressions. Through role-play, they learn about different cultural practices and practice using English in real-life situations.
 
 **Teacher Activities**
 
@@ -130,13 +130,13 @@ Then, students become familiar with the vocabulary needed to understand greeting
 
 **Digital Resources**
 
-- [https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#listen1, https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#listen2 - Lesson 3 website's Listen & Speak 1,2 section]
-- [Speaking prompts and dialogue examples help students practice meaningful conversations.]
+- https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#listen1, https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#listen2 - Lesson 3 website's Listen & Speak 1,2 section
+- Speaking prompts and dialogue examples help students practice meaningful conversations.
 
 **Assessment and Feedback**
 
-- Learners: [Check their own learning by reviewing whether they can ask and answer questions using the target expressions and describe at least one country's greeting custom.]
-- Teacher: [Monitors pair conversations, assesses students' use of key expressions, pronunciation, and understanding of cultural customs, and provides corrective feedback when necessary.]
+- Learners: Check their own learning by reviewing whether they can ask and answer questions using the target expressions and describe at least one country's greeting custom.
+- Teacher: Monitors pair conversations, assesses students' use of key expressions, pronunciation, and understanding of cultural customs, and provides corrective feedback when necessary.
 
 ## 5. Website Structure
 
@@ -146,12 +146,13 @@ Add or remove pages as needed.]
 
 | Page | Main Content and Function |
 |---|---|
-| Home | [Lesson introduction and navigation] |
-| [Instruction] | [Provides step-by-step instructions on how to use the website and participate in each learning activity. It guides students through the website's features and explains how to complete the activities.] |
-| [Vocabulary] | [Introduces 14 key vocabulary words with their meanings and pronunciation audio. Students can learn and review important words related to greetings and cultures. The page also allows students to take meaning and spelling tests to check their understanding and memorization of the vocabulary.] |
-| [Reading] | [Presents six reading scenes about greeting customs in different countries. Students can learn how people greet each other around the world.] |
-| [Grammar] | [Provides explanations and examples of the third-person singular present tense and imperative sentences. Students can practice each grammar point through separate quizzes to check their understanding.] |
-| [Guestbook] | [Allows students to share their thoughts and reflections about greeting expressions and different cultures. Students can write messages using their nicknames and read comments posted by their classmates.] |
+| Login | Lesson introduction and navigation |
+| Home | Lesson introduction and navigation |
+| Instruction | Provides step-by-step instructions on how to use the website and participate in each learning activity. It guides students through the website's features and explains how to complete the activities. |
+| Vocabulary | Introduces 14 key vocabulary words with their meanings and pronunciation audio. Students can learn and review important words related to greetings and cultures. The page also allows students to take meaning and spelling tests to check their understanding and memorization of the vocabulary. |
+| Reading | Presents six reading scenes about greeting customs in different countries. Students can learn how people greet each other around the world. |
+| Grammar | Provides explanations and examples of the third-person singular present tense and imperative sentences. Students can practice each grammar point through separate quizzes to check their understanding. |
+| Guestbook | Allows students to share their thoughts and reflections about greeting expressions and different cultures. Students can write messages using their nicknames and read comments posted by their classmates. |
 
 
 ## 6. Video Tour
@@ -166,7 +167,7 @@ guided tour of the website.]
 
 ## 7. Design Rationale
 
-[Our lesson focuses on Vocabulary and Speaking because these two skills are essential for basic English communication, especially for first-year middle school students. We chose these two focuses because students need to understand basic words and expressions before they can communicate confidently in English. 
+Our lesson focuses on Vocabulary and Speaking because these two skills are essential for basic English communication, especially for first-year middle school students. We chose these two focuses because students need to understand basic words and expressions before they can communicate confidently in English. 
 
 Vocabulary and Speaking are connected in a two-way relationship. Vocabulary provides students with the words and expressions they need to communicate, while speaking activities give them opportunities to use those words in meaningful contexts. Through speaking practice, students can reinforce their vocabulary knowledge, become more familiar with the pronunciation of words, and learn how to use expressions appropriately in real-life situations. Therefore, combining these two learning focuses helps students develop both their knowledge of English and their ability to communicate effectively.
 
@@ -180,7 +181,7 @@ In addition, we included a Grammar page to help students understand and practice
 
 Digital resources enhance students' learning by providing pronunciation audio, interactive practice, and easy access to different learning materials. Students can listen to the correct pronunciation repeatedly and practice English at their own pace. They can also receive immediate feedback through quizzes and review the learning materials whenever they need to. These features make learning more convenient and provide students with opportunities for independent practice.
 
-Finally, this lesson is suitable for first-year middle school students because it uses familiar everyday situations and simple English expressions. The topic of greetings is closely related to students' daily lives, so they can easily understand the context and connect the lesson to their own experiences. The combination of visual materials, audio resources, and interactive activities helps maintain students' interest and encourages them to participate actively.]
+Finally, this lesson is suitable for first-year middle school students because it uses familiar everyday situations and simple English expressions. The topic of greetings is closely related to students' daily lives, so they can easily understand the context and connect the lesson to their own experiences. The combination of visual materials, audio resources, and interactive activities helps maintain students' interest and encourages them to participate actively.
 
 Consider the following questions:
 
@@ -192,13 +193,13 @@ Consider the following questions:
 
 ## 8. Group Reflection
 
-[Through this project, our group learned how to design English learning activities that match students' language levels and learning needs. We realized that even simple activities need to be carefully planned so that students can understand the instructions and participate without difficulty. We also learned how to use digital tools to create various types of learning activities, such as vocabulary tests, dialogue practice, and grammar quizzes. This experience helped us better understand how to create learning materials that students can use actively and independently.
+Through this project, our group learned how to design English learning activities that match students' language levels and learning needs. We realized that even simple activities need to be carefully planned so that students can understand the instructions and participate without difficulty. We also learned how to use digital tools to create various types of learning activities, such as vocabulary tests, dialogue practice, and grammar quizzes. This experience helped us better understand how to create learning materials that students can use actively and independently.
 
 During the project, one of the main challenges was implementing the login system, making the website easy for students to access, and developing a separate page for teachers. We wanted students to be able to join the website simply by entering their student ID or password without needing to create or have a Supabase account. However, setting up this system and connecting it to the website required careful planning and technical adjustments. We also found it challenging to create a teacher page with functions that would help teachers manage and monitor students' learning activities. 이 부분 다시 작성
 
 Before using this lesson in an actual classroom, we would like to improve the website by testing all its functions and checking whether the activities can be completed within the 45-minute lesson. We would also like to collect feedback from students and make adjustments based on their English proficiency and learning needs. For example, we could provide additional hints or examples for students who find the activities difficult and offer more challenging tasks for students who finish early. Through these improvements, we hope to make the lesson more effective and suitable for different learners.
 
-Overall, this project helped us understand how to combine English teaching methods with digital resources. It also gave us valuable experience in thinking from the students' perspective and designing learning activities that encourage active participation.]
+Overall, this project helped us understand how to combine English teaching methods with digital resources. It also gave us valuable experience in thinking from the students' perspective and designing learning activities that encourage active participation.
 
 - What did your group learn from this project?
 - What challenges did you encounter, and how did you address them?
@@ -209,18 +210,19 @@ Overall, this project helped us understand how to combine English teaching metho
 
 ### Learning Materials and References
 
-- [Lesson 3, Hello Around the World]
-- [https://s25g01.streamlit.app/ - previous project1 for ideas about app design and classroom use]
-- [https://g03final.streamlit.app/ - previous project2 for ideas about app design and classroom use]
+- Lesson 3, Hello Around the World
+- https://s25g01.streamlit.app/ - previous project1 for ideas about app design and classroom use
+- https://g03final.streamlit.app/ - previous project2 for ideas about app design and classroom use
 
 ### Digital Tools
 
 - Streamlit
 - GitHub
 - Supabase
+  
 ### Generative AI
 
-- AI tools used: [Chat GPT]
+- AI tools used: Chat GPT
 - Conversation share link(s): [고나연 : 문채원 : 옥예서 : 탁서영 :]
 - Conversation log PDF(s): [Filename(s) or link(s)]
 

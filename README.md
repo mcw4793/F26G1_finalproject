@@ -241,7 +241,7 @@ Overall, this project helped us understand how to combine English teaching metho
 
 - AI tools used: Chat GPT
 - Conversation share link(s): 고나연 : https://share.gemini.google/soT4Hm1RmkJU, 문채원 : https://chatgpt.com/share/6b193beb-0400-83e8-a852-ba15974ff0d4, 옥예서 : https://chatgpt.com/share/6b193327-7c34-83ec-956c-adc097a2ba7d?ogimg=plain, 탁서영 : https://chatgpt.com/share/6b18d20b-64d4-83ee-89de-e91ddfb98529?ogimg=plain
-- Conversation log PDF(s): [Filename(s) or link(s)]
+- Conversation log PDF(s): file:///C:/Users/mcw47/Downloads/Conversation_Log_G1_English_Learning_App.pdf
 
 ## 10. Final Project Checklist
 

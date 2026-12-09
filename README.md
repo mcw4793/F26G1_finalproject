@@ -46,9 +46,9 @@ Adjust the stages and time allocation as needed.]
 | Stage | Time | Teacher Activities | Learner Activities | Digital Resources |
 |---|---:|---|---|---|
 | Introduction | 5 min |Activates prior knowledge and introduces greeting customs.|Share experiences and guess countries.|Lesson 3 website, greeting audio clips|
-| Learning Activity 1 | 15 min |Introduces vocabulary items and guides pronunciation practice.|Repeat words, read examples, and review meanings.|audio pronunciation, example sentences|
-| Learning Activity 2 | 20 min |Models key expressions and guides pair role-play.|Practice dialogues using country cards.|key expressions, speaking prompts, vocabulary list|
-| Review and Assessment | 5 min |Guides students through diverse quizzes on the meaning and spelling, reading and third-person singular and imperative sentences.|Improve their English skills by completing interactive quizzes and reviewing what they have learned.|Meaning and Spelling quiz, Reading quiz, third-person singular and imperative quiz|
+| Learning Activity 1 | 15 min |Introduces 14 key vocabulary words&examples and guides students to do reading activites.|Repeat words, read example sentences, and complete a reading activity.|audio pronunciation, example sentences, reading passages|
+| Learning Activity 2 | 20 min |Models key expressions and explains target grammar. Guides pair dialogue practice.|Learn important expressions. And practice dialogues using country cards and learned expressions.|speaking prompts, key grammar expressions|
+| Review and Assessment | 5 min |Guides students through vocabulary, reading and grammar quizzes.|Improve their English skills by completing interactive quizzes and reviewing what they have learned.|Meaning and Spelling quiz, Reading quiz, third-person singular and imperative quiz|
 | **Total** | **45 min** | | | |
 
 ## 4. Learning Activities

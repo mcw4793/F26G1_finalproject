@@ -147,9 +147,12 @@ Add or remove pages as needed.]
 | Page | Main Content and Function |
 |---|---|
 | Home | [Lesson introduction and navigation] |
-| [Page title] | [Content and purpose] |
-| [Page title] | [Content and purpose] |
-| [Page title] | [Content and purpose] |
+| [Instruction] | [Provides step-by-step instructions on how to use the website and participate in each learning activity. It guides students through the website's features and explains how to complete the activities.] |
+| [Vocabulary] | [Introduces 14 key vocabulary words with their meanings and pronunciation audio. Students can learn and review important words related to greetings and cultures. The page also allows students to take meaning and spelling tests to check their understanding and memorization of the vocabulary.] |
+| [Reading] | [Presents six reading scenes about greeting customs in different countries. Students can learn how people greet each other around the world.] |
+| [Grammar] | [Provides explanations and examples of the third-person singular present tense and imperative sentences. Students can practice each grammar point through separate quizzes to check their understanding.] |
+| [Guestbook] | [Allows students to share their thoughts and reflections about greeting expressions and different cultures. Students can write messages using their nicknames and read comments posted by their classmates.] |
+
 
 ## 6. Video Tour
 
@@ -163,8 +166,21 @@ guided tour of the website.]
 
 ## 7. Design Rationale
 
-[Explain the educational reasons behind your lesson
-and website design.]
+[Our lesson focuses on Vocabulary and Speaking because these two skills are essential for basic English communication, especially for first-year middle school students. We chose these two focuses because students need to understand basic words and expressions before they can communicate confidently in English. 
+
+Vocabulary and Speaking are connected in a two-way relationship. Vocabulary provides students with the words and expressions they need to communicate, while speaking activities give them opportunities to use those words in meaningful contexts. Through speaking practice, students can reinforce their vocabulary knowledge, become more familiar with the pronunciation of words, and learn how to use expressions appropriately in real-life situations. Therefore, combining these two learning focuses helps students develop both their knowledge of English and their ability to communicate effectively.
+
+First, vocabulary knowledge provides the foundation for speaking. Students need to understand and remember key words related to greetings and different cultures before they can use greeting expressions confidently. Therefore, we included 14 key vocabulary words with meanings and pronunciation audio. Students can also take meaning and spelling tests to check their understanding and reinforce their vocabulary knowledge.
+
+Second, Vocabulary and Speaking are closely connected because vocabulary learning helps students understand and use expressions in actual communication. Rather than simply memorizing words, students practice using expressions such as "Nice to meet you," "Where are you from?" and "How do you say hello in _____?" through dialogue activities. In this way, students can apply the vocabulary they have learned to meaningful speaking situations.
+
+We chose vocabulary quizzes and dialogue practice because they allow students to learn new words and immediately use them in communication. The meaning and spelling tests help students review and check their vocabulary knowledge, while dialogue activities give them opportunities to practice speaking in realistic situations. The reading activities also provide cultural background knowledge, helping students understand that greeting customs differ across countries.
+
+In addition, we included a Grammar page to help students understand and practice the grammatical structures used in the lesson. It covers the third-person singular present tense and imperative sentences, with separate quizzes for each grammar point. Students can review the explanations and apply what they have learned by answering quiz questions. This allows them to check their understanding immediately and reinforce their grammatical knowledge through interactive practice.
+
+Digital resources enhance students' learning by providing pronunciation audio, interactive practice, and easy access to different learning materials. Students can listen to the correct pronunciation repeatedly and practice English at their own pace. They can also receive immediate feedback through quizzes and review the learning materials whenever they need to. These features make learning more convenient and provide students with opportunities for independent practice.
+
+Finally, this lesson is suitable for first-year middle school students because it uses familiar everyday situations and simple English expressions. The topic of greetings is closely related to students' daily lives, so they can easily understand the context and connect the lesson to their own experiences. The combination of visual materials, audio resources, and interactive activities helps maintain students' interest and encourages them to participate actively.]
 
 Consider the following questions:
 

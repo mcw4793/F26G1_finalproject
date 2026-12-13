@@ -23,21 +23,21 @@
 | Target learners | K7 |
 | Lesson duration | 45 minutes |
 | Learning Focus 1 | Vocabulary |
-| Learning Focus 2 | Speaking |
+| Learning Focus 2 | Reading |
 | Streamlit website | https://g1-final.streamlit.app/ |
 | Video tour | https://youtu.be/F0SyoU7I_JE?si=KHAPJNDDJpip4IhI |
 
 ## 2. Lesson Overview
 
-This lesson is based on Lesson 3, Hello Around the World. It is designed for first-year middle school students in Korea. Through learning vocabulary and practicing speaking, students explore greeting customs in different countries, understand cultural diversity, and learn to apply their knowledge in real-life communication.
+This lesson is based on Lesson 3, Hello Around the World. It is designed for first-year middle school students in Korea. Through this app, students explore greeting customs in different countries, understand cultural diversity, and learn to apply their knowledge in real-life communication.
 
 ### Learning Objectives
 
 By the end of the lesson, students will be able to:
 
 - Students will be able to understand and use the key vocabulary items related to greetings and cultural practices in context.
-- Students will be able to ask and answer questions about greeting customs in different countries and describe them using appropriate English expressions in real-life situations.
-
+- Students will be able to understand the main ideas and specific information in reading passages about greeting customs in different countries.
+- 
 ## 3. Lesson Plan
 
 [Describe the overall sequence of your lesson.
@@ -46,9 +46,9 @@ Adjust the stages and time allocation as needed.]
 | Stage | Time | Teacher Activities | Learner Activities | Digital Resources |
 |---|---:|---|---|---|
 | Introduction | 5 min |Activates prior knowledge and introduces greeting customs.|Share experiences and guess countries.|Lesson 3 website, greeting audio clips|
-| Learning Activity 1 | 15 min |Introduces 14 key vocabulary words&examples and guides students to do reading activites.|Repeat words, read example sentences, and complete a reading activity.|audio pronunciation, example sentences, reading passages|
-| Learning Activity 2 | 20 min |Models key expressions and explains target grammar. Guides pair dialogue practice.|Learn important expressions. And practice dialogues using country cards and learned expressions.|speaking prompts, key grammar expressions|
-| Review and Assessment | 5 min |Guides students through vocabulary, reading and grammar quizzes.|Improve their English skills by completing interactive quizzes and reviewing what they have learned.|Meaning and Spelling quiz, Reading quiz, third-person singular and imperative quiz|
+| Learning Activity 1 | 15 min |Introduces 14 key vocabulary words&examples and guides students to do vocabulary tests.|Listen&Repeat words, read example sentences, and complete vocabulary tests.|Vocabulary page, audio pronunciation, example sentences, Meaning and Spelling tests|
+| Learning Activity 2 | 20 min |Guides students through reading passages about greeting customs in different countries. Encourages students to identify important information and briefly reviews related grammar points.|Read six different scenes, listen to the audio, identify important information about different greeting customs and review grammar strucutres.|Reading page, prompts according to scenes, audio recordings, Grammar page|
+| Review and Assessment | 5 min |Guides students through vocabulary, reading and grammar quizzes.|Improve their English skills by completing interactive quizzes and reviewing what they have learned.|Meaning and Spelling tests, Reading quiz, third-person singular and imperative quiz|
 | **Total** | **45 min** | | | |
 
 ## 4. Learning Activities

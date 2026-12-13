@@ -93,11 +93,11 @@ Then, students become familiar with the vocabulary needed to understand greeting
 
 **Digital Resources**
 
-- https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#words - Lesson 3 website's Words section
+1. https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#words - Lesson 3 website's Words section
 - Provides key vocabulary items with Korean meanings and example sentences. Allows students to listen to accurate pronunciation and practice independently.
 - The hide/show translation feature encourages active recall and helps students check their vocabulary knowledge.
 
-- https://g1-final.streamlit.app/vocabulary
+2. https://g1-final.streamlit.app/vocabulary
 - The Meaning Test and Spelling Test allow students to check their understanding of word meanings and spelling through interactive practice.
   
 **Assessment and Feedback**
@@ -150,10 +150,10 @@ Through these activities, students develop their reading comprehension skills an
 
 **Digital Resources**
 
-- https://g1-final.streamlit.app/reading
+1. https://g1-final.streamlit.app/reading
 - It presents six reading scenes about greeting customs in different countries. It also provides audio recordings for the entire text and individual scenes, allowing students to listen while following the passages. This helps students to explore different greeting customs and develop their reading comprehension skills. Furthermore, it provides interactive questions to check students' understanding of the reading passages. It allows students to review the information they have learned about greeting customs in different countries. 
 
-- https://g1-final.streamlit.app/grammar
+2. https://g1-final.streamlit.app/grammar
 - Students can review the target grammar structures and practice using them through grammar quizzes. It serves as supplementary learning material to support students' understanding of English sentence structures.
   
 **Assessment and Feedback**

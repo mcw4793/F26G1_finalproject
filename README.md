@@ -184,7 +184,7 @@ Add or remove pages as needed.]
 - **Video title:** Website Tutorial : Hello Around the World
 - **Duration:** 6:13
 - **Language:** English
-- **Video link:** [https://youtu.be/F0SyoU7I_JE?si=KHAPJNDDJpip4IhI](https://youtu.be/tzvBotaZuik?si=v97wlsoWtJKllRxI)
+- **Video link:**  https://youtu.be/tzvBotaZuik?si=uJW7kg-0QU5ghbs8
 
 [Briefly describe what visitors can learn from your
 guided tour of the website.]

@@ -171,7 +171,7 @@ Add or remove pages as needed.]
 |---|---|
 | Login | Allows students to log in and access the learning website. |
 | Home | Introduces the lesson topic and provides navigation to each learning activity. |
-| Instruction | Provides step-by-step instructions on how to use the website and participate in each learning activity. It guides students through the website's features and explains how to complete the activities. |
+| Instruction | Provides step-by-step instructions on how to use the website and participate in each learning activity through video. It guides students through the website's features and explains how to complete the activities. |
 | Vocabulary | Introduces 14 key vocabulary words with their meanings and pronunciation audio. Students can learn and review important words related to greetings and cultures. The page also allows students to take meaning and spelling tests to check their understanding and memorization of the vocabulary. |
 | Reading | Presents six reading scenes about greeting customs in different countries. Students can learn how people greet each other around the world. |
 | Grammar | Provides explanations and examples of the third-person singular present tense and imperative sentences. Students can practice each grammar point through separate quizzes to check their understanding. |
@@ -182,7 +182,7 @@ Add or remove pages as needed.]
 ## 6. Video Tour
 
 - **Video title:** Website Tutorial : Hello Around the World
-- **Duration:** 6:13
+- **Duration:** 4:23
 - **Language:** English
 - **Video link:**  https://youtu.be/tzvBotaZuik?si=uJW7kg-0QU5ghbs8
 

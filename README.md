@@ -35,9 +35,9 @@ This lesson is based on Lesson 3, Hello Around the World. It is designed for fir
 
 By the end of the lesson, students will be able to:
 
-- Students will be able to understand and use the key vocabulary items related to greetings and cultural practices in context.
+- Students will be able to understand and pronounce the key vocabulary items related to greetings and cultural practices in context.
 - Students will be able to understand the main ideas and specific information in reading passages about greeting customs in different countries.
-- 
+  
 ## 3. Lesson Plan
 
 [Describe the overall sequence of your lesson.
@@ -59,7 +59,7 @@ Adjust the stages and time allocation as needed.]
 
 **Learning Objective**
 
-Students will be able to understand and pronounce the key vocabulary items related to greetings and cultural practices.
+Students will be able to understand and pronounce the key vocabulary items related to greetings and cultural practices in context.
 
 **Activity Description**
 
@@ -105,66 +105,61 @@ Then, students become familiar with the vocabulary needed to understand greeting
 - Learners: Check their understanding by recalling the meanings of the 14 vocabulary items, reviewing example sentences, and completing the Meaning Test and Spelling Test.
 - Teacher: Monitor students’ participation and pronunciation during vocabulary practice, check their performance on the meaning and spelling tests and provide additional explanations or feedback when needed.
 
-### 4.2. Learning Focus 2: Speaking
-
-**Activity Title:** Greeting Customs Role-play
+### 4.2. Learning Focus 2: Reading
+**Activity Title:** Reading Around the World
 
 **Learning Objective**
 
-Students will be able to ask and answer questions about greeting customs in different countries and describe these customs using appropriate English expressions in everyday communication.
+Students will be able to understand the main ideas and specific information in reading passages about greeting customs in different countries.
 
 **Activity Description**
 
-Students use the Reading, and Grammar sections to develop their speaking skills.
-Students select different scenes on the Reading section and read the dialogues about greeting customs in each country. 
-They listen to the audio recordings while following the text and practice reading the dialogues aloud. 
-Then, they work in pairs and take turns asking and answering questions using the key expressions.
-They also complete the Reading Quiz to check their understanding of the reading passages and different greeting customs.
-Furthermore, they also review the grammar points, including the third-person singular present tense and imperative sentences. 
-They work with a partner, taking turns asking and answering questions and using the grammar expressions in their own sentences.
-After the conversation practice, students complete the Grammar Quiz on the website to check their understanding of the target grammar structures and how to use them correctly.
+Students use the Reading section of the website to explore six reading scenes about greeting customs in different countries.
+They select each scene and read the passages to learn how people greet one another in different cultural situations.
+They can listen to the audio recordings while following the text, which helps them understand the passages and become familiar with English pronunciation and intonation.
+Students are encouraged to identify the main ideas and specific information in each passage. After reading, they complete the Reading Quiz to check their comprehension and understanding of different greeting customs.
+Furthermore, students can use the Grammar section as supplementary learning material. 
+They review the third-person singular present tense and imperative sentences presented in the textbook. 
+They can also complete grammar quizzes to reinforce their understanding of these structures and become more familiar with the sentence patterns used in the lesson.
+Through these activities, students develop their reading comprehension skills and gain a better understanding of cultural diversity around the world.
 
 **Teacher Activities**
 
-- Introduces key speaking expressions and demonstrates a sample dialogue.
-- Models correct pronunciation and intonation.
-- Organizes students into pairs and gives them time to practice.
-- Provides speaking prompts and dialogue examples to help students form sentences.
-- Guides students in selecting scenes and practicing the dialogues on the Reading page.
-- Guides students through the Reading Quiz to check their understanding of greeting customs.
-- Briefly explains the third-person singular present tense and imperative sentences.
-- Guides students to do pair-work by making sentences with grammar expressions.
-- Provides the grammar quizzes and provides explanations for incorrect answers.
-- Gives hints and feedback when students have difficulty expressing their ideas.
+- Introduces the topic of greeting customs in different countries and activates students' prior knowledge.
+- Guides students in selecting and reading the six scenes on the Reading page.
+- Encourages students to read the passages carefully and identify important information.
+- Plays the audio recordings and guides students to follow the text while listening.
+- Explains unfamiliar vocabulary and expressions when necessary.
+- Asks comprehension questions to check students' understanding of the passages.
+- Guides students through the Reading Quiz to assess their reading comprehension.
+- Briefly reviews the third-person singular present tense and imperative sentences presented in the Grammar section.
+- Guides students through the grammar quizzes as additional practice.
+- Provides explanations and feedback when students have difficulty understanding the passages or grammar structures.
 
 **Learner Activities**
 
-- Select a scene, read the dialogue about a country, and and learn about greeting expressions and customs in different countries.
-- Listen to the audio recordings and practice reading the dialogues aloud with appropriate pronunciation and intonation.
-- Work in pairs to ask and answer questions about greeting customs.
-- Use expressions such as "How do you say hello in ~?" and "Where are you from?".
-- Present their dialogues to the class.
-- Complete the Reading Quiz to check their understanding of different greeting customs.
-- Next, review the third-person singular present tense and imperative sentences on the Grammar page.
-- Participate in pair activities where you speak using grammatical expressions.
-- Present their dialogues to the class.
-- Complete the grammar quizzes and review incorrect answers.
+- Explore six reading scenes about greeting customs in different countries.
+- Read the passages and learn how people greet one another in different cultures.
+- Listen to the audio recordings while following the written text.
+- Identify important information and understand the main ideas of each passage.
+- Answer comprehension questions about the reading passages.
+- Complete the Reading Quiz to check their understanding.
+- Review incorrect answers and revisit the passages when necessary.
+- Review the third-person singular present tense and imperative sentences on the Grammar page.
+- Complete the grammar quizzes to reinforce their understanding of the target structures.
 
 **Digital Resources**
 
-- https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#listen1, https://mk316.github.io/Lessons/lessons/lesson3/Lesson3.html#listen2 - Lesson 3 website's Listen & Speak 1,2 section
-- Speaking prompts and dialogue examples help students practice meaningful conversations.
-
 - https://g1-final.streamlit.app/reading
-- It provides audio recordings for the entire text and individual scenes, allowing students to listen to the dialogues while following the text. This helps students become familiar with natural pronunciation, intonation, and speaking patterns. These digital resources support students in developing speaking confidence and using English expressions in meaningful cultural contexts.
+- It presents six reading scenes about greeting customs in different countries. It also provides audio recordings for the entire text and individual scenes, allowing students to listen while following the passages. This helps students to explore different greeting customs and develop their reading comprehension skills. Furthermore, it provides interactive questions to check students' understanding of the reading passages. It allows students to review the information they have learned about greeting customs in different countries. 
 
 - https://g1-final.streamlit.app/grammar
-- Students can review the target grammar structures and practice using them through grammar quizzes. Then, they can apply grammar expressions correctly when talking about greeting customs in different countries.
+- Students can review the target grammar structures and practice using them through grammar quizzes. It serves as supplementary learning material to support students' understanding of English sentence structures.
   
 **Assessment and Feedback**
 
-- Learners: Check their own learning by reviewing whether they can ask and answer questions using the target expressions and describe at least one country's greeting custom. They can do that by utilizing reading and grammar quizzes.
-- Teacher: Monitors pair conversations and dialogue practice, assesses students' use of key expressions, pronunciation, checks quiz resuls and provides corrective feedback when necessary.
+- Learners: Check their reading comprehension by identifying the main ideas and specific information in the passages and completing the Reading Quiz. They can revisit the reading materials and listen to the audio recordings to review information they find difficult. They can also complete grammar quizzes to check their understanding of the target grammatical structures that are needed to read English sentences. 
+- Teacher: Monitors students' reading activities, checks their understanding through comprehension questions and quiz results, and provides additional explanations or feedback when necessary. The teacher also checks students' grammar quiz results and provides further explanations if needed.
 
 ## 5. Website Structure
 
@@ -181,7 +176,8 @@ Add or remove pages as needed.]
 | Reading | Presents six reading scenes about greeting customs in different countries. Students can learn how people greet each other around the world. |
 | Grammar | Provides explanations and examples of the third-person singular present tense and imperative sentences. Students can practice each grammar point through separate quizzes to check their understanding. |
 | Guestbook | Allows students to share their thoughts and reflections about greeting expressions and different cultures. Students can write messages using their nicknames and read comments posted by their classmates. |
-
+| Account | Displays students' overall learning completion rate and progress in Vocabulary, Reading, and Grammar. It also shows their highest quiz accuracy, completed Reading scenes (out of 6), and completed quizzes (out of 5), helping them monitor their learning progress. |
+| Teacher Dashboard | Allows teachers to check students' records and monitor their learning activities. Teachers can access student-related information and review students' learning progress through the dashboard. (pin number : 1234) |
 
 ## 6. Video Tour
 

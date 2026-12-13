@@ -245,11 +245,13 @@ Overall, this project helped us understand how to combine English teaching metho
 ### Generative AI
 
 - AI tools used: Chat GPT, Gemini
+  
 - Conversation share link(s):
 - 고나연 : https://share.gemini.google/soT4Hm1RmkJU
 - 문채원 : https://chatgpt.com/share/6b193beb-0400-83e8-a852-ba15974ff0d4
 - 옥예서 : https://chatgpt.com/share/6b193327-7c34-83ec-956c-adc097a2ba7d?ogimg=plain
 - 탁서영 : https://chatgpt.com/share/6b18d20b-64d4-83ee-89de-e91ddfb98529?ogimg=plain
+  
 - Conversation log PDF(s):
 - 고나연 : file:///C:/Users/mcw47/OneDrive/%EB%AC%B8%EC%84%9C/%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1%20%EB%B0%9B%EC%9D%80%20%ED%8C%8C%EC%9D%BC/%EB%94%94%EC%A7%80%ED%84%B8%EB%A6%AC%ED%84%B0%EB%9F%AC%EC%8B%9C%20pdf.pdf
 - 문채원 : file:///C:/Users/mcw47/Downloads/Conversation_Log_G1_English_Learning_App.pdf
